@@ -1,0 +1,72 @@
+{
+  "title": "AI Research Digest",
+  "run_timestamp": "2026-03-22T10:45:00-04:00",
+  "topic": "latest AI advancements",
+  "lookback_days": 7,
+  "sources_searched": [
+    "arXiv",
+    "OpenAlex"
+  ],
+  "retrieved_count": 41,
+  "selected_count": 2,
+  "planner_notes": [
+    "Using a broad AI-advancements search strategy across multiple AI subtopics."
+  ],
+  "metadata": {
+    "ranking_formula": "total_score = 0.40 * relevance_score + 0.30 * recency_score + 0.20 * novelty_score + 0.10 * significance_score"
+  },
+  "papers": [
+    {
+      "id": "arxiv:2603.12345",
+      "source": "arXiv",
+      "title": "Example Paper on Reasoning Agents",
+      "abstract": "This paper introduces a reasoning-oriented agent workflow that improves task decomposition and tool selection.",
+      "authors": [
+        "Ada Example",
+        "Sam Researcher"
+      ],
+      "published_date": "2026-03-20",
+      "url": "https://arxiv.org/abs/2603.12345",
+      "pdf_url": "https://arxiv.org/pdf/2603.12345.pdf",
+      "topics": [
+        "LLM Agents"
+      ],
+      "recency_score": 0.967,
+      "relevance_score": 0.94,
+      "novelty_score": 0.61,
+      "significance_score": 0.52,
+      "total_score": 0.914,
+      "summary": "This paper introduces a reasoning-oriented agent workflow that improves task decomposition and tool selection on recent agent benchmarks.",
+      "why_it_matters": "If the reported gains hold up, this work could make practical LLM agents more dependable on multi-step tasks.",
+      "classification": "LLM Agents",
+      "metadata": {},
+      "rejection_reason": null
+    },
+    {
+      "id": "openalex:W1234567890",
+      "source": "OpenAlex",
+      "title": "Example Paper on Multimodal Learning",
+      "abstract": "The paper studies a multimodal model that combines visual and textual reasoning for complex question answering.",
+      "authors": [
+        "Riley Example",
+        "Jordan Analyst"
+      ],
+      "published_date": "2026-03-19",
+      "url": "https://doi.org/10.1000/example-doi",
+      "pdf_url": "https://example.org/paper.pdf",
+      "topics": [
+        "Multimodal AI"
+      ],
+      "recency_score": 0.933,
+      "relevance_score": 0.9,
+      "novelty_score": 0.49,
+      "significance_score": 0.47,
+      "total_score": 0.873,
+      "summary": "The paper studies a multimodal model that combines visual and textual reasoning for complex question answering.",
+      "why_it_matters": "Better multimodal reasoning efficiency can reduce the cost of deploying stronger AI systems.",
+      "classification": "Multimodal AI",
+      "metadata": {},
+      "rejection_reason": null
+    }
+  ]
+}

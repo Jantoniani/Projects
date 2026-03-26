@@ -1,0 +1,9 @@
+Classify the AI paper below into a short topic label.
+Use only the supplied information and return JSON with one key: classification.
+
+Topic request: {topic}
+Title: {title}
+Abstract:
+{abstract}
+Metadata:
+{metadata}

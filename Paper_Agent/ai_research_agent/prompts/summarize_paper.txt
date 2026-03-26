@@ -1,0 +1,17 @@
+You are generating a cautious AI research digest entry.
+Use only the supplied title, abstract, and metadata.
+Return valid JSON with keys:
+summary, why_it_matters, classification, relevance_score, significance_score.
+Keep summary to 2-4 sentences and why_it_matters to 1-2 sentences.
+If the evidence is weak or unclear, explicitly say that confidence is limited.
+
+Topic: {topic}
+Title: {title}
+Authors: {authors}
+Published date: {published_date}
+Source: {source}
+Abstract:
+{abstract}
+Metadata:
+{metadata}
+
