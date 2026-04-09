@@ -1,0 +1,430 @@
+{
+  "success": true,
+  "user_message": "Find recent advancements in AI agents harnesses and email me a summary",
+  "parsed_request": {
+    "original_message": "Find recent advancements in AI agents harnesses and email me a summary",
+    "search_topic": "recent advancements in AI agents harnesses",
+    "num_results": 3,
+    "send_email": true,
+    "recipient_email": "jeremy.antoniani@gmail.com",
+    "summary_style": null,
+    "notes": [
+      "null"
+    ]
+  },
+  "selected_results": [
+    {
+      "title": "From Context Engineering to AI Agent Harnesses: The New ...",
+      "url": "https://high-signal.delphina.ai/episode/context-engineering-to-ai-agent-harnesses-the-new-software-discipline",
+      "snippet": "Model Improvement Drives Agent Autonomy and Reliability. Agents have become significantly more viable because frontier models are much better at",
+      "rank": 1
+    },
+    {
+      "title": "Every AI Needs a Harness AI (Claude Code, MIT, Stanford) - YouTube",
+      "url": "https://www.youtube.com/watch?v=yOeVi3aQ9Kg",
+      "snippet": "Simple visual explanation of Meta-Harness, a fascinating new framework where a lead AI agent reads its own execution logs, debugs complex",
+      "rank": 2
+    },
+    {
+      "title": "The Layer That Makes AI Agents Actually Work | by Steven Cen",
+      "url": "https://medium.com/@cenrunzhe/from-prompt-engineering-to-harness-engineering-the-layer-that-makes-ai-agents-actually-work-466fe0489fbe",
+      "snippet": "In this article, we will trace the evolution from prompt engineering through context engineering to harness engineering, examine what harnesses",
+      "rank": 3
+    }
+  ],
+  "final_summary": {
+    "executive_summary": "Recent sources on advancements in AI agents and harnesses could not provide sufficient readable content for a detailed summary.",
+    "source_summaries": [
+      {
+        "url": "https://high-signal.delphina.ai/episode/context-engineering-to-ai-agent-harnesses-the-new-software-discipline",
+        "title": "From Context Engineering to AI Agent Harnesses: The New ...",
+        "summary": "Could not retrieve enough readable content to summarize this source.",
+        "key_points": [],
+        "caveats": [
+          "Tavily extract returned no usable content for https://high-signal.delphina.ai/episode/context-engineering-to-ai-agent-harnesses-the-new-software-discipline."
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=yOeVi3aQ9Kg",
+        "title": "Every AI Needs a Harness AI (Claude Code, MIT, Stanford) - YouTube",
+        "summary": "Could not retrieve enough readable content to summarize this source.",
+        "key_points": [],
+        "caveats": [
+          "Tavily extract returned no usable content for https://www.youtube.com/watch?v=yOeVi3aQ9Kg."
+        ]
+      },
+      {
+        "url": "https://medium.com/@cenrunzhe/from-prompt-engineering-to-harness-engineering-the-layer-that-makes-ai-agents-actually-work-466fe0489fbe",
+        "title": "The Layer That Makes AI Agents Actually Work | by Steven Cen",
+        "summary": "Could not retrieve enough readable content to summarize this source.",
+        "key_points": [],
+        "caveats": [
+          "Tavily extract returned no usable content for https://medium.com/@cenrunzhe/from-prompt-engineering-to-harness-engineering-the-layer-that-makes-ai-agents-actually-work-466fe0489fbe."
+        ]
+      }
+    ],
+    "cross_source_takeaway": "No usable insights or key points were extracted from the available sources regarding recent advancements in AI agents harnesses.",
+    "sources": [
+      {
+        "title": "From Context Engineering to AI Agent Harnesses: The New ...",
+        "url": "https://high-signal.delphina.ai/episode/context-engineering-to-ai-agent-harnesses-the-new-software-discipline",
+        "snippet": "Model Improvement Drives Agent Autonomy and Reliability. Agents have become significantly more viable because frontier models are much better at",
+        "rank": 1
+      },
+      {
+        "title": "Every AI Needs a Harness AI (Claude Code, MIT, Stanford) - YouTube",
+        "url": "https://www.youtube.com/watch?v=yOeVi3aQ9Kg",
+        "snippet": "Simple visual explanation of Meta-Harness, a fascinating new framework where a lead AI agent reads its own execution logs, debugs complex",
+        "rank": 2
+      },
+      {
+        "title": "The Layer That Makes AI Agents Actually Work | by Steven Cen",
+        "url": "https://medium.com/@cenrunzhe/from-prompt-engineering-to-harness-engineering-the-layer-that-makes-ai-agents-actually-work-466fe0489fbe",
+        "snippet": "In this article, we will trace the evolution from prompt engineering through context engineering to harness engineering, examine what harnesses",
+        "rank": 3
+      }
+    ]
+  },
+  "email_result": {
+    "attempted": true,
+    "sent": true,
+    "recipient_email": "jeremy.antoniani@gmail.com",
+    "subject": "Research summary: recent advancements in AI agents harnesses",
+    "provider_message": "{\"structuredContent\": {\"attempted\": true, \"sent\": true, \"recipient_email\": \"jeremy.antoniani@gmail.com\", \"subject\": \"Research summary: recent advancements in AI agents harnesses\", \"provider_message\": \"Email sent via SMTP host smtp.gmail.com.\"}, \"content\": [{\"type\": \"text\", \"text\": \"{\\n  \\\"attempted\\\": true,\\n  \\\"sent\\\": true,\\n  \\\"recipient_email\\\": \\\"jeremy.antoniani@gmail.com\\\",\\n  \\\"subject\\\": \\\"Research summary: recent advancements in AI agents harnesses\\\",\\n  \\\"provider_message\\\": \\\"Email sent via SMTP host smtp.gmail.com.\\\"\\n}\", \"annotations\": null, \"meta\": null}], \"isError\": false}"
+  },
+  "warnings": [
+    "Tavily extract returned no usable content for https://high-signal.delphina.ai/episode/context-engineering-to-ai-agent-harnesses-the-new-software-discipline.",
+    "Tavily extract returned no usable content for https://www.youtube.com/watch?v=yOeVi3aQ9Kg.",
+    "Tavily extract returned no usable content for https://medium.com/@cenrunzhe/from-prompt-engineering-to-harness-engineering-the-layer-that-makes-ai-agents-actually-work-466fe0489fbe."
+  ],
+  "errors": [],
+  "artifact_paths": {
+    "run_json": "C:\\Users\\jerem\\Documents\\Projects\\Google_Agent\\outputs\\latest_run.json",
+    "email_txt": "C:\\Users\\jerem\\Documents\\Projects\\Google_Agent\\outputs\\latest_email.txt"
+  },
+  "events": [
+    {
+      "event_type": "run_started",
+      "step": "start",
+      "message": "Agent run started.",
+      "progress_percent": 0,
+      "timestamp": "2026-04-09T17:04:53.035054Z",
+      "data": {
+        "user_message": "Find recent advancements in AI agents harnesses and email me a summary",
+        "dry_run": false
+      }
+    },
+    {
+      "event_type": "request_parsed",
+      "step": "parse_request",
+      "message": "Parsed request for topic 'recent advancements in AI agents harnesses'.",
+      "progress_percent": 10,
+      "timestamp": "2026-04-09T17:04:57.903161Z",
+      "data": {
+        "parsed_request": {
+          "original_message": "Find recent advancements in AI agents harnesses and email me a summary",
+          "search_topic": "recent advancements in AI agents harnesses",
+          "num_results": 3,
+          "send_email": true,
+          "recipient_email": "jeremy.antoniani@gmail.com",
+          "summary_style": null,
+          "notes": [
+            "null"
+          ]
+        }
+      }
+    },
+    {
+      "event_type": "search_started",
+      "step": "search_web",
+      "message": "Searching the web for 'recent advancements in AI agents harnesses'.",
+      "progress_percent": 20,
+      "timestamp": "2026-04-09T17:04:57.903561Z",
+      "data": {
+        "search_topic": "recent advancements in AI agents harnesses",
+        "requested_results": 3
+      }
+    },
+    {
+      "event_type": "search_completed",
+      "step": "search_web",
+      "message": "Selected 3 top search result(s).",
+      "progress_percent": 30,
+      "timestamp": "2026-04-09T17:05:00.604462Z",
+      "data": {
+        "selected_results": [
+          {
+            "title": "From Context Engineering to AI Agent Harnesses: The New ...",
+            "url": "https://high-signal.delphina.ai/episode/context-engineering-to-ai-agent-harnesses-the-new-software-discipline",
+            "snippet": "Model Improvement Drives Agent Autonomy and Reliability. Agents have become significantly more viable because frontier models are much better at",
+            "rank": 1
+          },
+          {
+            "title": "Every AI Needs a Harness AI (Claude Code, MIT, Stanford) - YouTube",
+            "url": "https://www.youtube.com/watch?v=yOeVi3aQ9Kg",
+            "snippet": "Simple visual explanation of Meta-Harness, a fascinating new framework where a lead AI agent reads its own execution logs, debugs complex",
+            "rank": 2
+          },
+          {
+            "title": "The Layer That Makes AI Agents Actually Work | by Steven Cen",
+            "url": "https://medium.com/@cenrunzhe/from-prompt-engineering-to-harness-engineering-the-layer-that-makes-ai-agents-actually-work-466fe0489fbe",
+            "snippet": "In this article, we will trace the evolution from prompt engineering through context engineering to harness engineering, examine what harnesses",
+            "rank": 3
+          }
+        ]
+      }
+    },
+    {
+      "event_type": "fetch_started",
+      "step": "fetch_source",
+      "message": "Fetching source 1/3: From Context Engineering to AI Agent Harnesses: The New ...",
+      "progress_percent": 30,
+      "timestamp": "2026-04-09T17:05:00.604795Z",
+      "data": {
+        "source_index": 1,
+        "source_count": 3,
+        "url": "https://high-signal.delphina.ai/episode/context-engineering-to-ai-agent-harnesses-the-new-software-discipline",
+        "rank": 1
+      }
+    },
+    {
+      "event_type": "fetch_completed",
+      "step": "fetch_source",
+      "message": "Fetch completed with warning for source 1/3.",
+      "progress_percent": 35,
+      "timestamp": "2026-04-09T17:05:01.227307Z",
+      "data": {
+        "source_index": 1,
+        "source_count": 3,
+        "page_content": {
+          "url": "https://high-signal.delphina.ai/episode/context-engineering-to-ai-agent-harnesses-the-new-software-discipline",
+          "title": "From Context Engineering to AI Agent Harnesses: The New ...",
+          "extracted_text": "",
+          "retrieval_ok": false,
+          "warning": "Tavily extract returned no usable content for https://high-signal.delphina.ai/episode/context-engineering-to-ai-agent-harnesses-the-new-software-discipline."
+        }
+      }
+    },
+    {
+      "event_type": "source_summarized",
+      "step": "summarize_source",
+      "message": "Summarized source 1/3.",
+      "progress_percent": 40,
+      "timestamp": "2026-04-09T17:05:01.227842Z",
+      "data": {
+        "source_index": 1,
+        "source_count": 3,
+        "source_summary": {
+          "url": "https://high-signal.delphina.ai/episode/context-engineering-to-ai-agent-harnesses-the-new-software-discipline",
+          "title": "From Context Engineering to AI Agent Harnesses: The New ...",
+          "summary": "Could not retrieve enough readable content to summarize this source.",
+          "key_points": [],
+          "caveats": [
+            "Tavily extract returned no usable content for https://high-signal.delphina.ai/episode/context-engineering-to-ai-agent-harnesses-the-new-software-discipline."
+          ]
+        }
+      }
+    },
+    {
+      "event_type": "fetch_started",
+      "step": "fetch_source",
+      "message": "Fetching source 2/3: Every AI Needs a Harness AI (Claude Code, MIT, Stanford) - YouTube",
+      "progress_percent": 45,
+      "timestamp": "2026-04-09T17:05:01.228222Z",
+      "data": {
+        "source_index": 2,
+        "source_count": 3,
+        "url": "https://www.youtube.com/watch?v=yOeVi3aQ9Kg",
+        "rank": 2
+      }
+    },
+    {
+      "event_type": "fetch_completed",
+      "step": "fetch_source",
+      "message": "Fetch completed with warning for source 2/3.",
+      "progress_percent": 50,
+      "timestamp": "2026-04-09T17:05:01.864188Z",
+      "data": {
+        "source_index": 2,
+        "source_count": 3,
+        "page_content": {
+          "url": "https://www.youtube.com/watch?v=yOeVi3aQ9Kg",
+          "title": "Every AI Needs a Harness AI (Claude Code, MIT, Stanford) - YouTube",
+          "extracted_text": "",
+          "retrieval_ok": false,
+          "warning": "Tavily extract returned no usable content for https://www.youtube.com/watch?v=yOeVi3aQ9Kg."
+        }
+      }
+    },
+    {
+      "event_type": "source_summarized",
+      "step": "summarize_source",
+      "message": "Summarized source 2/3.",
+      "progress_percent": 55,
+      "timestamp": "2026-04-09T17:05:01.864645Z",
+      "data": {
+        "source_index": 2,
+        "source_count": 3,
+        "source_summary": {
+          "url": "https://www.youtube.com/watch?v=yOeVi3aQ9Kg",
+          "title": "Every AI Needs a Harness AI (Claude Code, MIT, Stanford) - YouTube",
+          "summary": "Could not retrieve enough readable content to summarize this source.",
+          "key_points": [],
+          "caveats": [
+            "Tavily extract returned no usable content for https://www.youtube.com/watch?v=yOeVi3aQ9Kg."
+          ]
+        }
+      }
+    },
+    {
+      "event_type": "fetch_started",
+      "step": "fetch_source",
+      "message": "Fetching source 3/3: The Layer That Makes AI Agents Actually Work | by Steven Cen",
+      "progress_percent": 60,
+      "timestamp": "2026-04-09T17:05:01.865050Z",
+      "data": {
+        "source_index": 3,
+        "source_count": 3,
+        "url": "https://medium.com/@cenrunzhe/from-prompt-engineering-to-harness-engineering-the-layer-that-makes-ai-agents-actually-work-466fe0489fbe",
+        "rank": 3
+      }
+    },
+    {
+      "event_type": "fetch_completed",
+      "step": "fetch_source",
+      "message": "Fetch completed with warning for source 3/3.",
+      "progress_percent": 65,
+      "timestamp": "2026-04-09T17:05:02.505987Z",
+      "data": {
+        "source_index": 3,
+        "source_count": 3,
+        "page_content": {
+          "url": "https://medium.com/@cenrunzhe/from-prompt-engineering-to-harness-engineering-the-layer-that-makes-ai-agents-actually-work-466fe0489fbe",
+          "title": "The Layer That Makes AI Agents Actually Work | by Steven Cen",
+          "extracted_text": "",
+          "retrieval_ok": false,
+          "warning": "Tavily extract returned no usable content for https://medium.com/@cenrunzhe/from-prompt-engineering-to-harness-engineering-the-layer-that-makes-ai-agents-actually-work-466fe0489fbe."
+        }
+      }
+    },
+    {
+      "event_type": "source_summarized",
+      "step": "summarize_source",
+      "message": "Summarized source 3/3.",
+      "progress_percent": 70,
+      "timestamp": "2026-04-09T17:05:02.506498Z",
+      "data": {
+        "source_index": 3,
+        "source_count": 3,
+        "source_summary": {
+          "url": "https://medium.com/@cenrunzhe/from-prompt-engineering-to-harness-engineering-the-layer-that-makes-ai-agents-actually-work-466fe0489fbe",
+          "title": "The Layer That Makes AI Agents Actually Work | by Steven Cen",
+          "summary": "Could not retrieve enough readable content to summarize this source.",
+          "key_points": [],
+          "caveats": [
+            "Tavily extract returned no usable content for https://medium.com/@cenrunzhe/from-prompt-engineering-to-harness-engineering-the-layer-that-makes-ai-agents-actually-work-466fe0489fbe."
+          ]
+        }
+      }
+    },
+    {
+      "event_type": "synthesis_started",
+      "step": "synthesize",
+      "message": "Synthesizing cross-source summary.",
+      "progress_percent": 90,
+      "timestamp": "2026-04-09T17:05:02.506832Z",
+      "data": {
+        "source_summary_count": 3
+      }
+    },
+    {
+      "event_type": "synthesis_completed",
+      "step": "synthesize",
+      "message": "Final summary synthesized.",
+      "progress_percent": 94,
+      "timestamp": "2026-04-09T17:05:05.475132Z",
+      "data": {
+        "final_summary": {
+          "executive_summary": "Recent sources on advancements in AI agents and harnesses could not provide sufficient readable content for a detailed summary.",
+          "source_summaries": [
+            {
+              "url": "https://high-signal.delphina.ai/episode/context-engineering-to-ai-agent-harnesses-the-new-software-discipline",
+              "title": "From Context Engineering to AI Agent Harnesses: The New ...",
+              "summary": "Could not retrieve enough readable content to summarize this source.",
+              "key_points": [],
+              "caveats": [
+                "Tavily extract returned no usable content for https://high-signal.delphina.ai/episode/context-engineering-to-ai-agent-harnesses-the-new-software-discipline."
+              ]
+            },
+            {
+              "url": "https://www.youtube.com/watch?v=yOeVi3aQ9Kg",
+              "title": "Every AI Needs a Harness AI (Claude Code, MIT, Stanford) - YouTube",
+              "summary": "Could not retrieve enough readable content to summarize this source.",
+              "key_points": [],
+              "caveats": [
+                "Tavily extract returned no usable content for https://www.youtube.com/watch?v=yOeVi3aQ9Kg."
+              ]
+            },
+            {
+              "url": "https://medium.com/@cenrunzhe/from-prompt-engineering-to-harness-engineering-the-layer-that-makes-ai-agents-actually-work-466fe0489fbe",
+              "title": "The Layer That Makes AI Agents Actually Work | by Steven Cen",
+              "summary": "Could not retrieve enough readable content to summarize this source.",
+              "key_points": [],
+              "caveats": [
+                "Tavily extract returned no usable content for https://medium.com/@cenrunzhe/from-prompt-engineering-to-harness-engineering-the-layer-that-makes-ai-agents-actually-work-466fe0489fbe."
+              ]
+            }
+          ],
+          "cross_source_takeaway": "No usable insights or key points were extracted from the available sources regarding recent advancements in AI agents harnesses.",
+          "sources": [
+            {
+              "title": "From Context Engineering to AI Agent Harnesses: The New ...",
+              "url": "https://high-signal.delphina.ai/episode/context-engineering-to-ai-agent-harnesses-the-new-software-discipline",
+              "snippet": "Model Improvement Drives Agent Autonomy and Reliability. Agents have become significantly more viable because frontier models are much better at",
+              "rank": 1
+            },
+            {
+              "title": "Every AI Needs a Harness AI (Claude Code, MIT, Stanford) - YouTube",
+              "url": "https://www.youtube.com/watch?v=yOeVi3aQ9Kg",
+              "snippet": "Simple visual explanation of Meta-Harness, a fascinating new framework where a lead AI agent reads its own execution logs, debugs complex",
+              "rank": 2
+            },
+            {
+              "title": "The Layer That Makes AI Agents Actually Work | by Steven Cen",
+              "url": "https://medium.com/@cenrunzhe/from-prompt-engineering-to-harness-engineering-the-layer-that-makes-ai-agents-actually-work-466fe0489fbe",
+              "snippet": "In this article, we will trace the evolution from prompt engineering through context engineering to harness engineering, examine what harnesses",
+              "rank": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_type": "email_started",
+      "step": "email",
+      "message": "Sending summary email to jeremy.antoniani@gmail.com.",
+      "progress_percent": 96,
+      "timestamp": "2026-04-09T17:05:05.475678Z",
+      "data": {
+        "recipient_email": "jeremy.antoniani@gmail.com",
+        "subject": "Research summary: recent advancements in AI agents harnesses"
+      }
+    },
+    {
+      "event_type": "email_completed",
+      "step": "email",
+      "message": "Email send completed.",
+      "progress_percent": 97,
+      "timestamp": "2026-04-09T17:05:09.783188Z",
+      "data": {
+        "email_result": {
+          "attempted": true,
+          "sent": true,
+          "recipient_email": "jeremy.antoniani@gmail.com",
+          "subject": "Research summary: recent advancements in AI agents harnesses",
+          "provider_message": "{\"structuredContent\": {\"attempted\": true, \"sent\": true, \"recipient_email\": \"jeremy.antoniani@gmail.com\", \"subject\": \"Research summary: recent advancements in AI agents harnesses\", \"provider_message\": \"Email sent via SMTP host smtp.gmail.com.\"}, \"content\": [{\"type\": \"text\", \"text\": \"{\\n  \\\"attempted\\\": true,\\n  \\\"sent\\\": true,\\n  \\\"recipient_email\\\": \\\"jeremy.antoniani@gmail.com\\\",\\n  \\\"subject\\\": \\\"Research summary: recent advancements in AI agents harnesses\\\",\\n  \\\"provider_message\\\": \\\"Email sent via SMTP host smtp.gmail.com.\\\"\\n}\", \"annotations\": null, \"meta\": null}], \"isError\": false}"
+        }
+      }
+    }
+  ]
+}
