@@ -4,10 +4,11 @@ from collections.abc import Iterator
 import logging
 
 from src.actions import (
+    assess_result_usability,
     fetch_page_content,
     format_email,
+    prioritize_search_results,
     search_web,
-    select_top_results,
     send_email,
     summarize_source,
     synthesize_final_summary,
@@ -43,6 +44,14 @@ def _build_result(state: AgentRunState, *, success: bool) -> AgentRunResult:
 def _source_progress(source_index: int, source_count: int, stage_offset: int) -> int:
     span = max(1, 45 // max(source_count, 1))
     return min(90, 30 + (source_index - 1) * span + stage_offset)
+
+
+def _format_extraction_warning(result_url: str, raw_warning: str | None) -> str:
+    warning_text = (raw_warning or "").strip()
+    if warning_text.startswith("Fetch failed for "):
+        detail = warning_text.split(": ", 1)[1] if ": " in warning_text else warning_text
+        return f"Extraction failed for source: {result_url}. {detail}"
+    return f"Could not extract usable text from source: {result_url}."
 
 
 def run_agent_stream(
@@ -85,7 +94,8 @@ def run_agent_stream(
             data={"parsed_request": state.parsed_request.model_dump(mode="json")},
         )
 
-        requested_search_count = max(3, state.parsed_request.num_results)
+        target_source_count = min(3, state.parsed_request.num_results)
+        candidate_limit = max(cfg.max_search_candidates, target_source_count)
         yield record_event(
             state,
             "search_started",
@@ -94,38 +104,77 @@ def run_agent_stream(
             progress_percent=20,
             data={
                 "search_topic": state.parsed_request.search_topic,
-                "requested_results": requested_search_count,
+                "requested_results": candidate_limit,
+                "target_usable_sources": target_source_count,
             },
         )
 
         all_results = search_web(
             state.parsed_request.search_topic,
-            num_results=requested_search_count,
+            num_results=candidate_limit,
             config=cfg,
             mcp_client=tool_client,
         )
-        state.selected_results = select_top_results(
+        candidate_results = prioritize_search_results(
             all_results,
-            k=min(3, state.parsed_request.num_results),
+            max_candidates=candidate_limit,
         )
-        if not state.selected_results:
+        if not candidate_results:
             raise RuntimeError("The MCP search tool returned no usable HTTP/HTTPS results.")
 
         yield record_event(
             state,
             "search_completed",
             "search_web",
-            f"Selected {len(state.selected_results)} top search result(s).",
+            f"Found {len(candidate_results)} candidate result(s); collecting up to {target_source_count} usable source(s).",
             progress_percent=30,
             data={
-                "selected_results": [
-                    result.model_dump(mode="json") for result in state.selected_results
+                "candidate_results": [
+                    result.model_dump(mode="json") for result in candidate_results
                 ]
             },
         )
 
-        source_count = len(state.selected_results)
-        for source_index, result in enumerate(state.selected_results, start=1):
+        source_count = len(candidate_results)
+        attempted_candidates = 0
+        for source_index, result in enumerate(candidate_results, start=1):
+            attempted_candidates = source_index
+            usability_status, usability_warning = assess_result_usability(result)
+            if usability_status == "skip":
+                warning = redact_string(usability_warning or f"Skipped source: {result.url}", secrets=secrets)
+                state.warnings.append(warning)
+                yield record_event(
+                    state,
+                    "fetch_started",
+                    "fetch_source",
+                    f"Skipping source {source_index}/{source_count}: {result.title}",
+                    progress_percent=_source_progress(source_index, source_count, 0),
+                    data={
+                        "source_index": source_index,
+                        "source_count": source_count,
+                        "url": result.url,
+                        "rank": result.rank,
+                        "skipped": True,
+                        "skip_reason": warning,
+                    },
+                )
+                yield record_event(
+                    state,
+                    "fetch_completed",
+                    "fetch_source",
+                    f"Skipped source {source_index}/{source_count}.",
+                    progress_percent=_source_progress(source_index, source_count, 5),
+                    data={
+                        "source_index": source_index,
+                        "source_count": source_count,
+                        "url": result.url,
+                        "rank": result.rank,
+                        "skipped": True,
+                        "skip_reason": warning,
+                    },
+                )
+                continue
+
             yield record_event(
                 state,
                 "fetch_started",
@@ -147,9 +196,16 @@ def run_agent_stream(
                 config=cfg,
                 mcp_client=tool_client,
             )
-            state.page_contents.append(page_content)
-            if page_content.warning:
-                state.warnings.append(redact_string(page_content.warning, secrets=secrets))
+            warning: str | None = None
+            if page_content.warning and not page_content.retrieval_ok:
+                warning = redact_string(
+                    _format_extraction_warning(result.url, page_content.warning),
+                    secrets=secrets,
+                )
+                state.warnings.append(warning)
+            elif page_content.warning:
+                warning = redact_string(page_content.warning, secrets=secrets)
+                state.warnings.append(warning)
 
             yield record_event(
                 state,
@@ -165,8 +221,14 @@ def run_agent_stream(
                     "source_index": source_index,
                     "source_count": source_count,
                     "page_content": page_content.model_dump(mode="json"),
+                    "warning": warning,
                 },
             )
+            if not page_content.retrieval_ok:
+                continue
+
+            state.selected_results.append(result)
+            state.page_contents.append(page_content)
 
             source_summary = summarize_source(
                 page_content,
@@ -186,6 +248,17 @@ def run_agent_stream(
                     "source_count": source_count,
                     "source_summary": source_summary.model_dump(mode="json"),
                 },
+            )
+
+            if len(state.selected_results) >= target_source_count:
+                break
+
+        if not state.selected_results:
+            raise RuntimeError("No usable sources could be extracted from the search results.")
+
+        if len(state.selected_results) < target_source_count:
+            state.warnings.append(
+                f"Only found {len(state.selected_results)} usable source(s) after checking {attempted_candidates} candidate result(s)."
             )
 
         yield record_event(

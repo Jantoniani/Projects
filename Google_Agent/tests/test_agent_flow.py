@@ -1,5 +1,5 @@
 from src import agent as agent_module
-from src.actions.search import select_top_results
+from src.actions.search import prioritize_search_results, select_top_results
 from src.config import AppConfig
 from src.models import (
     EmailSendResult,
@@ -58,6 +58,22 @@ def test_select_top_results_returns_top_3_unique_urls() -> None:
     ]
 
 
+def test_prioritize_search_results_deprioritizes_youtube_and_medium() -> None:
+    results = [
+        SearchResult(title="YouTube", url="https://www.youtube.com/watch?v=1", snippet="video", rank=1),
+        SearchResult(title="Normal", url="https://example.com/article", snippet="article", rank=2),
+        SearchResult(title="Medium", url="https://medium.com/@writer/post", snippet="post", rank=3),
+    ]
+
+    prioritized = prioritize_search_results(results)
+
+    assert [item.url for item in prioritized] == [
+        "https://example.com/article",
+        "https://medium.com/@writer/post",
+        "https://www.youtube.com/watch?v=1",
+    ]
+
+
 def test_run_agent_handles_one_failed_fetch_and_saves_dry_run_artifacts(monkeypatch, tmp_path) -> None:
     config = AppConfig(default_recipient_email="reader@example.com", outputs_dir=tmp_path)
 
@@ -69,10 +85,13 @@ def test_run_agent_handles_one_failed_fetch_and_saves_dry_run_artifacts(monkeypa
         recipient_email="reader@example.com",
     )
     selected_results = [
-        SearchResult(title="One", url="https://example.com/1", snippet="a", rank=1),
-        SearchResult(title="Two", url="https://example.com/2", snippet="b", rank=2),
-        SearchResult(title="Three", url="https://example.com/3", snippet="c", rank=3),
+        SearchResult(title="YouTube", url="https://www.youtube.com/watch?v=1", snippet="video", rank=1),
+        SearchResult(title="One", url="https://example.com/1", snippet="a", rank=2),
+        SearchResult(title="Two", url="https://example.com/2", snippet="b", rank=3),
+        SearchResult(title="Three", url="https://example.com/3", snippet="c", rank=4),
+        SearchResult(title="Four", url="https://example.com/4", snippet="d", rank=5),
     ]
+    fetch_calls: list[str] = []
 
     def fake_parse_user_request(message: str, config=None):
         return parsed_request
@@ -81,6 +100,7 @@ def test_run_agent_handles_one_failed_fetch_and_saves_dry_run_artifacts(monkeypa
         return selected_results
 
     def fake_fetch_page_content(url: str, *, query=None, fallback_title=None, config=None, mcp_client=None):
+        fetch_calls.append(url)
         if url.endswith("/2"):
             return PageContent(
                 url=url,
@@ -140,7 +160,10 @@ def test_run_agent_handles_one_failed_fetch_and_saves_dry_run_artifacts(monkeypa
 
     assert result.success is True
     assert result.final_summary is not None
-    assert any("Fetch failed for test case" in warning for warning in result.warnings)
+    assert result.selected_results[0].url == "https://example.com/1"
+    assert result.selected_results[-1].url == "https://example.com/4"
+    assert "https://www.youtube.com/watch?v=1" not in fetch_calls
+    assert any("Extraction failed for source: https://example.com/2." in warning for warning in result.warnings)
     assert result.email_result is not None
     assert result.email_result.attempted is False
     assert result.artifact_paths["run_json"].endswith("latest_run.json")
@@ -228,6 +251,76 @@ def test_run_agent_stream_emits_expected_event_sequence(monkeypatch, tmp_path) -
     assert event_types[-1] == "run_completed"
     assert events[-1].data is not None
     assert events[-1].data["result"]["success"] is True
+
+
+def test_run_agent_succeeds_with_fewer_than_three_usable_sources(monkeypatch, tmp_path) -> None:
+    config = AppConfig(default_recipient_email="reader@example.com", outputs_dir=tmp_path)
+    parsed_request = ParsedRequest(
+        original_message="Find sources on AI agents",
+        search_topic="AI agents",
+        num_results=3,
+        send_email=False,
+        recipient_email="reader@example.com",
+    )
+    candidate_results = [
+        SearchResult(title="Video", url="https://youtu.be/demo", snippet="video", rank=1),
+        SearchResult(title="One", url="https://example.com/1", snippet="a", rank=2),
+        SearchResult(title="Two", url="https://example.com/2", snippet="b", rank=3),
+    ]
+
+    monkeypatch.setattr(agent_module, "parse_user_request", lambda message, config=None: parsed_request)
+    monkeypatch.setattr(
+        agent_module,
+        "search_web",
+        lambda topic, *, num_results=3, config=None, mcp_client=None: candidate_results,
+    )
+    monkeypatch.setattr(
+        agent_module,
+        "fetch_page_content",
+        lambda url, *, query=None, fallback_title=None, config=None, mcp_client=None: PageContent(
+            url=url,
+            title=fallback_title,
+            extracted_text=f"Extracted text for {url}",
+            retrieval_ok=True,
+            warning=None,
+        ),
+    )
+    monkeypatch.setattr(
+        agent_module,
+        "summarize_source",
+        lambda page_content, search_result, topic, *, config=None: SourceSummary(
+            url=search_result.url,
+            title=search_result.title,
+            summary=f"Summary for {search_result.title}",
+            key_points=[search_result.title],
+            caveats=[],
+        ),
+    )
+    monkeypatch.setattr(
+        agent_module,
+        "synthesize_final_summary",
+        lambda parsed_request, source_summaries, selected_results, *, config=None: FinalSummary(
+            executive_summary="Used available sources successfully.",
+            source_summaries=source_summaries,
+            cross_source_takeaway="The agent degrades gracefully when only two sources are usable.",
+            sources=selected_results,
+        ),
+    )
+    monkeypatch.setattr(
+        agent_module,
+        "send_email",
+        lambda *args, **kwargs: EmailSendResult(attempted=False, sent=False),
+    )
+
+    result = agent_module.run_agent(
+        "Find sources on AI agents",
+        dry_run=True,
+        config=config,
+    )
+
+    assert result.success is True
+    assert len(result.selected_results) == 2
+    assert any("Only found 2 usable source(s)" in warning for warning in result.warnings)
 
 
 def test_run_agent_proceeds_past_search_with_tavily_success_payload(monkeypatch, tmp_path) -> None:

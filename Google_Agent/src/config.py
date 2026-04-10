@@ -30,6 +30,7 @@ class AppConfig(BaseModel):
     smtp_from_email: str | None = None
     smtp_use_tls: bool = True
     request_timeout_seconds: int = 20
+    max_search_candidates: int = 8
     max_source_chars: int = 12_000
     max_summary_input_chars: int = 8_000
     log_level: str = "INFO"
@@ -38,6 +39,7 @@ class AppConfig(BaseModel):
     @field_validator(
         "smtp_port",
         "request_timeout_seconds",
+        "max_search_candidates",
         "max_source_chars",
         "max_summary_input_chars",
     )
@@ -97,6 +99,7 @@ def get_app_config() -> AppConfig:
         smtp_from_email=os.getenv("SMTP_FROM_EMAIL") or None,
         smtp_use_tls=os.getenv("SMTP_USE_TLS", "true"),
         request_timeout_seconds=int(os.getenv("REQUEST_TIMEOUT_SECONDS", "20")),
+        max_search_candidates=int(os.getenv("MAX_SEARCH_CANDIDATES", "8")),
         max_source_chars=int(os.getenv("MAX_SOURCE_CHARS", "12000")),
         max_summary_input_chars=int(os.getenv("MAX_SUMMARY_INPUT_CHARS", "8000")),
         log_level=os.getenv("LOG_LEVEL", "INFO"),

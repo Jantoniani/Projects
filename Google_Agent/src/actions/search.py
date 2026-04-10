@@ -5,6 +5,7 @@ from __future__ import annotations
 from typing import Any
 import json
 import logging
+from urllib.parse import urlparse
 
 from src.config import AppConfig, get_app_config
 from src.mcp_client import MCPToolClient, extract_urls_from_text
@@ -53,6 +54,8 @@ _ERROR_MESSAGE_KEYS = (
     "title",
 )
 _PREVIEW_MAX_CHARS = 160
+_KNOWN_UNSUPPORTED_HOSTS = ("youtube.com", "youtu.be")
+_LOWER_CONFIDENCE_HOSTS = ("medium.com",)
 
 
 def _decode_jsonish_string(value: str) -> Any:
@@ -69,6 +72,58 @@ def _decode_jsonish_string(value: str) -> Any:
 
 def _looks_like_result_item(raw_item: dict[str, Any]) -> bool:
     return any(raw_item.get(key) for key in ("url", "link", "href"))
+
+
+def _hostname(url: str) -> str:
+    hostname = (urlparse(url).hostname or "").lower()
+    if hostname.startswith("www."):
+        return hostname[4:]
+    return hostname
+
+
+def _host_matches(hostname: str, suffixes: tuple[str, ...]) -> bool:
+    return any(hostname == suffix or hostname.endswith(f".{suffix}") for suffix in suffixes)
+
+
+def assess_result_usability(result: SearchResult) -> tuple[str, str | None]:
+    """
+    Classify a search result for extraction usability.
+
+    Returns one of:
+    - ``skip`` for known unsupported/low-value sources to avoid extracting
+    - ``lower_confidence`` for sources we can still try, but after stronger candidates
+    - ``normal`` for standard candidates
+    """
+
+    hostname = _hostname(result.url)
+    if _host_matches(hostname, _KNOWN_UNSUPPORTED_HOSTS):
+        return (
+            "skip",
+            f"Skipped likely unsupported source type: YouTube page ({result.url}).",
+        )
+    if _host_matches(hostname, _LOWER_CONFIDENCE_HOSTS):
+        return "lower_confidence", None
+    return "normal", None
+
+
+def prioritize_search_results(
+    results: list[SearchResult],
+    *,
+    max_candidates: int | None = None,
+) -> list[SearchResult]:
+    """Prioritize more extractable sources while preserving rank within each tier."""
+
+    priority_order = {"normal": 0, "lower_confidence": 1, "skip": 2}
+    prioritized = sorted(
+        results,
+        key=lambda result: (
+            priority_order.get(assess_result_usability(result)[0], 99),
+            result.rank,
+        ),
+    )
+    if max_candidates is None:
+        return prioritized
+    return prioritized[:max_candidates]
 
 
 def _payload_diagnostics(payload: Any) -> dict[str, Any]:
