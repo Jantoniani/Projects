@@ -21,6 +21,16 @@ class FakeSearchClient:
         return self.payload
 
 
+class FakeExtractClient:
+    def __init__(self, payload):
+        self.payload = payload
+        self.calls: list[dict[str, object]] = []
+
+    def call_extract_tool(self, urls, *, query: str | None = None):
+        self.calls.append({"urls": urls, "query": query})
+        return self.payload
+
+
 class FakeContentBlock:
     def __init__(self, payload: dict[str, object]):
         self.payload = payload
@@ -348,7 +358,9 @@ def test_mcp_client_uses_exact_discovered_tool_names(monkeypatch, tmp_path) -> N
 
     assert calls[0]["tool_name"] == "tavily_search"
     assert calls[0]["arguments"]["query"] == "ai agents"
+    assert calls[0]["arguments"]["include_raw_content"] is True
     assert calls[1]["tool_name"] == "tavily_extract"
+    assert calls[1]["arguments"] == {"urls": ["https://example.com/article"]}
     assert page.retrieval_ok is True
     assert results["structuredContent"]["results"][0]["url"] == "https://example.com/article"
 
@@ -378,6 +390,82 @@ def test_mcp_client_resolves_hyphenated_tavily_aliases(monkeypatch, tmp_path) ->
     client.call_extract_tool("https://example.com/article")
 
     assert calls == ["tavily_search", "tavily_extract"]
+
+
+def test_fetch_page_content_accepts_successful_extract_response() -> None:
+    client = FakeExtractClient(
+        {
+            "structuredContent": {
+                "results": [
+                    {
+                        "url": "https://example.com/article/",
+                        "title": "Article",
+                        "raw_content": "This is a sufficiently detailed extracted article body for testing.",
+                    }
+                ],
+                "failed_results": [],
+            }
+        }
+    )
+
+    page = fetch_page_content(
+        "https://example.com/article",
+        fallback_title="Fallback",
+        mcp_client=client,
+    )
+
+    assert client.calls == [{"urls": "https://example.com/article", "query": None}]
+    assert page.retrieval_ok is True
+    assert page.title == "Article"
+    assert "sufficiently detailed extracted article body" in page.extracted_text
+
+
+def test_fetch_page_content_uses_failed_results_warning() -> None:
+    client = FakeExtractClient(
+        {
+            "results": [],
+            "failed_results": [
+                {
+                    "url": "https://example.com/article",
+                    "error": "Blocked by the target site.",
+                }
+            ],
+        }
+    )
+
+    page = fetch_page_content(
+        "https://example.com/article",
+        fallback_title="Fallback",
+        mcp_client=client,
+    )
+
+    assert page.retrieval_ok is False
+    assert page.warning == "Extraction failed for https://example.com/article: Blocked by the target site."
+
+
+def test_fetch_page_content_falls_back_to_search_raw_content() -> None:
+    client = FakeExtractClient(
+        {
+            "results": [],
+            "failed_results": [
+                {
+                    "url": "https://example.com/article",
+                    "error": "Dynamic page could not be rendered.",
+                }
+            ],
+        }
+    )
+
+    page = fetch_page_content(
+        "https://example.com/article",
+        fallback_title="Fallback",
+        search_raw_content="Search result raw content is available here and long enough to use as a fallback.",
+        mcp_client=client,
+    )
+
+    assert page.retrieval_ok is True
+    assert page.warning == "Used Tavily search raw content fallback for source: https://example.com/article."
+    assert "long enough to use as a fallback" in page.extracted_text
 
 
 def test_mcp_client_invalid_tavily_tool_name_fails_with_available_tools(monkeypatch, tmp_path) -> None:

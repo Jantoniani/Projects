@@ -20,6 +20,7 @@ class FakeMCPClient:
                         "title": "Structured Result",
                         "url": "https://example.com/structured",
                         "snippet": "A useful structured result.",
+                        "raw_content": "Search raw content for structured result fallback support.",
                         "rank": 1,
                     }
                 ]
@@ -36,6 +37,63 @@ class FakeMCPClient:
                     "raw_content": "Structured result content for summarization.",
                 }
             ]
+        }
+
+
+class FallbackOnlyMCPClient:
+    def call_search_tool(self, query: str, num_results: int):
+        return {
+            "structuredContent": {
+                "results": [
+                    {
+                        "title": "Fallback Source",
+                        "url": "https://example.com/fallback",
+                        "snippet": "A fallback candidate.",
+                        "raw_content": "Fallback raw content from Tavily search is long enough to summarize safely.",
+                        "rank": 1,
+                    }
+                ]
+            }
+        }
+
+    def call_extract_tool(self, urls, *, query: str | None = None):
+        url = urls if isinstance(urls, str) else urls[0]
+        return {
+            "results": [],
+            "failed_results": [
+                {
+                    "url": url,
+                    "error": "Dynamic page could not be extracted.",
+                }
+            ],
+        }
+
+
+class ZeroSourceMCPClient:
+    def call_search_tool(self, query: str, num_results: int):
+        return {
+            "structuredContent": {
+                "results": [
+                    {
+                        "title": "Broken Source",
+                        "url": "https://example.com/broken",
+                        "snippet": "A broken candidate.",
+                        "rank": 1,
+                    }
+                ]
+            }
+        }
+
+    def call_extract_tool(self, urls, *, query: str | None = None):
+        url = urls if isinstance(urls, str) else urls[0]
+        return {
+            "results": [],
+            "failed_results": [
+                {
+                    "url": url,
+                    "error": "Blocked by the target site.",
+                }
+            ],
         }
 
 
@@ -99,7 +157,15 @@ def test_run_agent_handles_one_failed_fetch_and_saves_dry_run_artifacts(monkeypa
     def fake_search_web(topic: str, *, num_results=3, config=None, mcp_client=None):
         return selected_results
 
-    def fake_fetch_page_content(url: str, *, query=None, fallback_title=None, config=None, mcp_client=None):
+    def fake_fetch_page_content(
+        url: str,
+        *,
+        query=None,
+        fallback_title=None,
+        search_raw_content=None,
+        config=None,
+        mcp_client=None,
+    ):
         fetch_calls.append(url)
         if url.endswith("/2"):
             return PageContent(
@@ -203,7 +269,7 @@ def test_run_agent_stream_emits_expected_event_sequence(monkeypatch, tmp_path) -
     monkeypatch.setattr(
         agent_module,
         "fetch_page_content",
-        lambda url, *, query=None, fallback_title=None, config=None, mcp_client=None: PageContent(
+        lambda url, *, query=None, fallback_title=None, search_raw_content=None, config=None, mcp_client=None: PageContent(
             url=url,
             title="MCP Python",
             extracted_text="MCP connects agents to tools using a protocol.",
@@ -259,7 +325,7 @@ def test_run_agent_succeeds_with_fewer_than_three_usable_sources(monkeypatch, tm
         original_message="Find sources on AI agents",
         search_topic="AI agents",
         num_results=3,
-        send_email=False,
+        send_email=True,
         recipient_email="reader@example.com",
     )
     candidate_results = [
@@ -277,7 +343,7 @@ def test_run_agent_succeeds_with_fewer_than_three_usable_sources(monkeypatch, tm
     monkeypatch.setattr(
         agent_module,
         "fetch_page_content",
-        lambda url, *, query=None, fallback_title=None, config=None, mcp_client=None: PageContent(
+        lambda url, *, query=None, fallback_title=None, search_raw_content=None, config=None, mcp_client=None: PageContent(
             url=url,
             title=fallback_title,
             extracted_text=f"Extracted text for {url}",
@@ -309,18 +375,26 @@ def test_run_agent_succeeds_with_fewer_than_three_usable_sources(monkeypatch, tm
     monkeypatch.setattr(
         agent_module,
         "send_email",
-        lambda *args, **kwargs: EmailSendResult(attempted=False, sent=False),
+        lambda *args, **kwargs: EmailSendResult(
+            attempted=True,
+            sent=True,
+            recipient_email="reader@example.com",
+            subject="Summary",
+            provider_message="Sent in test.",
+        ),
     )
 
     result = agent_module.run_agent(
         "Find sources on AI agents",
-        dry_run=True,
+        dry_run=False,
         config=config,
     )
 
     assert result.success is True
     assert len(result.selected_results) == 2
     assert any("Only found 2 usable source(s)" in warning for warning in result.warnings)
+    assert result.email_result is not None
+    assert result.email_result.sent is True
 
 
 def test_run_agent_proceeds_past_search_with_tavily_success_payload(monkeypatch, tmp_path) -> None:
@@ -372,6 +446,83 @@ def test_run_agent_proceeds_past_search_with_tavily_success_payload(monkeypatch,
     assert len(result.selected_results) == 1
     assert result.selected_results[0].url == "https://example.com/structured"
     assert result.final_summary is not None
+
+
+def test_run_agent_uses_search_raw_content_fallback_when_extract_fails(monkeypatch, tmp_path) -> None:
+    config = AppConfig(default_recipient_email="reader@example.com", outputs_dir=tmp_path)
+    parsed_request = ParsedRequest(
+        original_message="Find fallback-capable Tavily results",
+        search_topic="fallback-capable Tavily results",
+        num_results=1,
+        send_email=False,
+        recipient_email="reader@example.com",
+    )
+
+    monkeypatch.setattr(agent_module, "parse_user_request", lambda message, config=None: parsed_request)
+    monkeypatch.setattr(
+        agent_module,
+        "summarize_source",
+        lambda page_content, search_result, topic, *, config=None: SourceSummary(
+            url=search_result.url,
+            title=search_result.title,
+            summary="Summary built from Tavily search raw content fallback.",
+            key_points=["Fallback content remained usable."],
+            caveats=[],
+        ),
+    )
+    monkeypatch.setattr(
+        agent_module,
+        "synthesize_final_summary",
+        lambda parsed_request, source_summaries, selected_results, *, config=None: FinalSummary(
+            executive_summary="The agent used fallback content successfully.",
+            source_summaries=source_summaries,
+            cross_source_takeaway="Search raw content can cover extract gaps.",
+            sources=selected_results,
+        ),
+    )
+    monkeypatch.setattr(
+        agent_module,
+        "send_email",
+        lambda *args, **kwargs: EmailSendResult(attempted=False, sent=False),
+    )
+
+    result = agent_module.run_agent(
+        "Find fallback-capable Tavily results",
+        dry_run=True,
+        config=config,
+        mcp_client=FallbackOnlyMCPClient(),
+    )
+
+    assert result.success is True
+    assert len(result.selected_results) == 1
+    assert any("Used Tavily search raw content fallback for source:" in warning for warning in result.warnings)
+
+
+def test_run_agent_fails_clearly_when_zero_usable_sources_exist(monkeypatch, tmp_path) -> None:
+    config = AppConfig(default_recipient_email="reader@example.com", outputs_dir=tmp_path)
+    parsed_request = ParsedRequest(
+        original_message="Find impossible sources",
+        search_topic="impossible sources",
+        num_results=1,
+        send_email=False,
+        recipient_email="reader@example.com",
+    )
+
+    monkeypatch.setattr(agent_module, "parse_user_request", lambda message, config=None: parsed_request)
+
+    result = agent_module.run_agent(
+        "Find impossible sources",
+        dry_run=True,
+        config=config,
+        mcp_client=ZeroSourceMCPClient(),
+    )
+
+    assert result.success is False
+    assert (
+        result.errors[0]
+        == "No usable sources could be extracted from the search results."
+    )
+    assert any("Extraction failed for https://example.com/broken:" in warning for warning in result.warnings)
 
 
 def test_run_agent_failure_is_sanitized_and_artifacts_do_not_leak_secret(monkeypatch, tmp_path) -> None:

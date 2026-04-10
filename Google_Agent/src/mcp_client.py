@@ -189,6 +189,7 @@ class MCPToolClient:
             "query": query,
             "max_results": num_results,
             "search_depth": "basic",
+            "include_raw_content": True,
         }
         return asyncio.run(
             self._call_tool(
@@ -208,14 +209,7 @@ class MCPToolClient:
             tool_role="extract",
         )
         url_list = [urls] if isinstance(urls, str) else urls
-        arguments: dict[str, Any] = {
-            "urls": url_list,
-            "format": "text",
-            "extract_depth": "basic",
-        }
-        if query:
-            arguments["query"] = query
-            arguments["chunks_per_source"] = 4
+        arguments: dict[str, Any] = {"urls": url_list}
         return asyncio.run(
             self._call_tool(
                 server_url=self._get_tavily_server_url(),

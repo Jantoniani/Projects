@@ -399,10 +399,22 @@ def _to_search_result(raw_item: Any, rank: int) -> SearchResult | None:
         or raw_item.get("text")
     )
     snippet = normalize_whitespace(str(snippet_value)) if snippet_value else None
+    raw_content_value = raw_item.get("raw_content")
+    raw_content = (
+        normalize_whitespace(str(raw_content_value))
+        if raw_content_value
+        else None
+    )
     item_rank = int(raw_item.get("rank") or raw_item.get("position") or rank)
     if not is_http_url(url):
         return None
-    return SearchResult(title=title, url=url, snippet=snippet, rank=item_rank)
+    return SearchResult(
+        title=title,
+        url=url,
+        snippet=snippet,
+        raw_content=raw_content,
+        rank=item_rank,
+    )
 
 
 def search_web(

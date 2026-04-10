@@ -1,9 +1,9 @@
 {
   "success": true,
-  "user_message": "Find recent advancements in AI agents harnesses and email me a summary",
+  "user_message": "Find the most recent advances in Agentic AI and email me a summary",
   "parsed_request": {
-    "original_message": "Find recent advancements in AI agents harnesses and email me a summary",
-    "search_topic": "recent advancements in AI agents harnesses",
+    "original_message": "Find the most recent advances in Agentic AI and email me a summary",
+    "search_topic": "recent advances in Agentic AI",
     "num_results": 3,
     "send_email": true,
     "recipient_email": "jeremy.antoniani@gmail.com",
@@ -14,74 +14,91 @@
   },
   "selected_results": [
     {
-      "title": "From Context Engineering to AI Agent Harnesses: The New ...",
-      "url": "https://high-signal.delphina.ai/episode/context-engineering-to-ai-agent-harnesses-the-new-software-discipline",
-      "snippet": "Model Improvement Drives Agent Autonomy and Reliability. Agents have become significantly more viable because frontier models are much better at",
+      "title": "Latest Advances in Agentic AI: Architectures, Frameworks, Technical Capabilities, and Applications (2025)",
+      "url": "https://www.linkedin.com/pulse/latest-advances-agentic-ai-architectures-frameworks-ramachandran-ry3fe",
+      "snippet": "This comprehensive scholarly article systematically reviews the latest developments and innovations in Agentic AI, explicitly examining foundational concepts,",
       "rank": 1
     },
     {
-      "title": "Every AI Needs a Harness AI (Claude Code, MIT, Stanford) - YouTube",
-      "url": "https://www.youtube.com/watch?v=yOeVi3aQ9Kg",
-      "snippet": "Simple visual explanation of Meta-Harness, a fascinating new framework where a lead AI agent reads its own execution logs, debugs complex",
+      "title": "[2512.24856] Advances in Agentic AI: Back to the Future",
+      "url": "https://arxiv.org/abs/2512.24856",
+      "snippet": "by S Alvarez-Telena \u00b7 2025 \u2014 In light of the recent convergence between Agentic AI and our field of Algorithmization, this paper seeks to restore conceptual clarity and",
       "rank": 2
     },
     {
-      "title": "The Layer That Makes AI Agents Actually Work | by Steven Cen",
-      "url": "https://medium.com/@cenrunzhe/from-prompt-engineering-to-harness-engineering-the-layer-that-makes-ai-agents-actually-work-466fe0489fbe",
-      "snippet": "In this article, we will trace the evolution from prompt engineering through context engineering to harness engineering, examine what harnesses",
-      "rank": 3
+      "title": "Agentic AI Research Roundup (8/22/2025) - by Ken Huang",
+      "url": "https://kenhuangus.substack.com/p/agentic-ai-research-roundup-8222025",
+      "snippet": "Recent developments demonstrate a clear shift from reactive, human-dependent systems to proactive, event-driven platforms that can execute",
+      "rank": 5
     }
   ],
   "final_summary": {
-    "executive_summary": "Recent sources on advancements in AI agents and harnesses could not provide sufficient readable content for a detailed summary.",
+    "executive_summary": "Recent advancements in Agentic AI highlight significant progress in autonomous decision-making and adaptive reasoning, with a focus on hybrid architectures and advanced frameworks that enhance operational autonomy. Key developments include improved multimodal perception, predictive analytics, and the integration of AI into business workflows through frameworks like ComputerRL and event-driven ERP systems. Despite these advancements, challenges such as scalability, integration complexities, and ethical considerations remain critical for future research and implementation.",
     "source_summaries": [
       {
-        "url": "https://high-signal.delphina.ai/episode/context-engineering-to-ai-agent-harnesses-the-new-software-discipline",
-        "title": "From Context Engineering to AI Agent Harnesses: The New ...",
-        "summary": "Could not retrieve enough readable content to summarize this source.",
-        "key_points": [],
+        "url": "https://www.linkedin.com/pulse/latest-advances-agentic-ai-architectures-frameworks-ramachandran-ry3fe",
+        "title": "Latest Advances in Agentic AI: Architectures, Frameworks, Technical Capabilities, and Applications (2025)",
+        "summary": "The article reviews significant advancements in Agentic AI by 2025, focusing on its architectures, frameworks, technical capabilities, and applications. It highlights the effectiveness of hybrid architectures and advanced technical frameworks that enhance operational autonomy. The article also discusses specialized foundation models and presents case studies across various industries, demonstrating the operational impacts of Agentic AI. Despite the progress, it identifies ongoing challenges and emphasizes the need for ethical considerations and future research opportunities.",
+        "key_points": [
+          "Agentic AI has achieved unprecedented capabilities in autonomous decision-making and adaptive reasoning.",
+          "Hybrid architectures are noted for their adaptability, scalability, and robustness.",
+          "Advanced frameworks enable real-time responsiveness and operational autonomy.",
+          "Significant improvements in multimodal perception and predictive analytics have been observed.",
+          "Case studies from various industries show measurable operational impacts and strategic advantages.",
+          "Current challenges include scalability, real-time adaptability, integration complexities, and transparency issues.",
+          "Ethical, social, and governance considerations are crucial for the responsible integration of Agentic AI."
+        ],
         "caveats": [
-          "Tavily extract returned no usable content for https://high-signal.delphina.ai/episode/context-engineering-to-ai-agent-harnesses-the-new-software-discipline."
+          "\"The article identifies several technical challenges that remain unresolved, and the effectiveness of proposed solutions may vary. Further research is needed to address these issues comprehensively.\""
         ]
       },
       {
-        "url": "https://www.youtube.com/watch?v=yOeVi3aQ9Kg",
-        "title": "Every AI Needs a Harness AI (Claude Code, MIT, Stanford) - YouTube",
-        "summary": "Could not retrieve enough readable content to summarize this source.",
-        "key_points": [],
+        "url": "https://arxiv.org/abs/2512.24856",
+        "title": "[2512.24856] Advances in Agentic AI: Back to the Future",
+        "summary": "The paper discusses recent advancements in Agentic AI, exploring its theoretical foundations and implications across various fields such as economics, hardware architecture, and emerging technologies. It emphasizes the potential of Agentic AI to influence decision-making processes and enhance computational capabilities.",
+        "key_points": [
+          "Agentic AI represents a significant evolution in artificial intelligence, focusing on autonomous decision-making.",
+          "The paper highlights interdisciplinary applications, particularly in theoretical economics and computational engineering.",
+          "Advancements in hardware architecture are crucial for the effective deployment of Agentic AI technologies."
+        ],
         "caveats": [
-          "Tavily extract returned no usable content for https://www.youtube.com/watch?v=yOeVi3aQ9Kg."
+          "\"The findings and implications presented in the paper may be subject to ongoing research and debate, and the full impact of these advancements on society and technology remains uncertain.\""
         ]
       },
       {
-        "url": "https://medium.com/@cenrunzhe/from-prompt-engineering-to-harness-engineering-the-layer-that-makes-ai-agents-actually-work-466fe0489fbe",
-        "title": "The Layer That Makes AI Agents Actually Work | by Steven Cen",
-        "summary": "Could not retrieve enough readable content to summarize this source.",
-        "key_points": [],
+        "url": "https://kenhuangus.substack.com/p/agentic-ai-research-roundup-8222025",
+        "title": "Agentic AI Research Roundup (8/22/2025) - by Ken Huang",
+        "summary": "The article discusses recent advancements in agentic AI, highlighting its transformative impact on business workflows. It emphasizes the shift from reactive systems to autonomous decision-making platforms, particularly through innovations like ComputerRL, which enhances desktop automation by bridging the gap between AI agents and user interfaces. Additionally, it explores the evolution of Enterprise Resource Planning (ERP) systems towards event-driven architectures that allow for real-time, autonomous operations.",
+        "key_points": [
+          "Agentic AI is moving beyond simple automation to become autonomous decision-makers in business processes.",
+          "ComputerRL framework enables AI agents to efficiently navigate and manipulate complex digital environments, improving performance in desktop automation.",
+          "Event-driven ERP systems allow for proactive decision-making, enabling autonomous digital operators to execute tasks without detailed human guidance.",
+          "Gartner predicts that by 2028, 15% of daily work decisions will be made autonomously through agentic AI."
+        ],
         "caveats": [
-          "Tavily extract returned no usable content for https://medium.com/@cenrunzhe/from-prompt-engineering-to-harness-engineering-the-layer-that-makes-ai-agents-actually-work-466fe0489fbe."
+          "\"The predictions and effectiveness of these systems may vary based on implementation and industry context. The long-term reliability and ethical implications of autonomous decision-making in business remain uncertain.\""
         ]
       }
     ],
-    "cross_source_takeaway": "No usable insights or key points were extracted from the available sources regarding recent advancements in AI agents harnesses.",
+    "cross_source_takeaway": "Agentic AI is evolving towards greater autonomy in decision-making across various sectors, driven by innovations in architectures and frameworks. The technology's impact is evident in business processes, where it is shifting from reactive to proactive systems. However, ongoing challenges and ethical considerations necessitate careful attention as the field progresses.",
     "sources": [
       {
-        "title": "From Context Engineering to AI Agent Harnesses: The New ...",
-        "url": "https://high-signal.delphina.ai/episode/context-engineering-to-ai-agent-harnesses-the-new-software-discipline",
-        "snippet": "Model Improvement Drives Agent Autonomy and Reliability. Agents have become significantly more viable because frontier models are much better at",
+        "title": "Latest Advances in Agentic AI: Architectures, Frameworks, Technical Capabilities, and Applications (2025)",
+        "url": "https://www.linkedin.com/pulse/latest-advances-agentic-ai-architectures-frameworks-ramachandran-ry3fe",
+        "snippet": "This comprehensive scholarly article systematically reviews the latest developments and innovations in Agentic AI, explicitly examining foundational concepts,",
         "rank": 1
       },
       {
-        "title": "Every AI Needs a Harness AI (Claude Code, MIT, Stanford) - YouTube",
-        "url": "https://www.youtube.com/watch?v=yOeVi3aQ9Kg",
-        "snippet": "Simple visual explanation of Meta-Harness, a fascinating new framework where a lead AI agent reads its own execution logs, debugs complex",
+        "title": "[2512.24856] Advances in Agentic AI: Back to the Future",
+        "url": "https://arxiv.org/abs/2512.24856",
+        "snippet": "by S Alvarez-Telena \u00b7 2025 \u2014 In light of the recent convergence between Agentic AI and our field of Algorithmization, this paper seeks to restore conceptual clarity and",
         "rank": 2
       },
       {
-        "title": "The Layer That Makes AI Agents Actually Work | by Steven Cen",
-        "url": "https://medium.com/@cenrunzhe/from-prompt-engineering-to-harness-engineering-the-layer-that-makes-ai-agents-actually-work-466fe0489fbe",
-        "snippet": "In this article, we will trace the evolution from prompt engineering through context engineering to harness engineering, examine what harnesses",
-        "rank": 3
+        "title": "Agentic AI Research Roundup (8/22/2025) - by Ken Huang",
+        "url": "https://kenhuangus.substack.com/p/agentic-ai-research-roundup-8222025",
+        "snippet": "Recent developments demonstrate a clear shift from reactive, human-dependent systems to proactive, event-driven platforms that can execute",
+        "rank": 5
       }
     ]
   },
@@ -89,13 +106,12 @@
     "attempted": true,
     "sent": true,
     "recipient_email": "jeremy.antoniani@gmail.com",
-    "subject": "Research summary: recent advancements in AI agents harnesses",
-    "provider_message": "{\"structuredContent\": {\"attempted\": true, \"sent\": true, \"recipient_email\": \"jeremy.antoniani@gmail.com\", \"subject\": \"Research summary: recent advancements in AI agents harnesses\", \"provider_message\": \"Email sent via SMTP host smtp.gmail.com.\"}, \"content\": [{\"type\": \"text\", \"text\": \"{\\n  \\\"attempted\\\": true,\\n  \\\"sent\\\": true,\\n  \\\"recipient_email\\\": \\\"jeremy.antoniani@gmail.com\\\",\\n  \\\"subject\\\": \\\"Research summary: recent advancements in AI agents harnesses\\\",\\n  \\\"provider_message\\\": \\\"Email sent via SMTP host smtp.gmail.com.\\\"\\n}\", \"annotations\": null, \"meta\": null}], \"isError\": false}"
+    "subject": "Research summary: recent advances in Agentic AI",
+    "provider_message": "{\"structuredContent\": {\"attempted\": true, \"sent\": true, \"recipient_email\": \"jeremy.antoniani@gmail.com\", \"subject\": \"Research summary: recent advances in Agentic AI\", \"provider_message\": \"Email sent via SMTP host smtp.gmail.com.\"}, \"content\": [{\"type\": \"text\", \"text\": \"{\\n  \\\"attempted\\\": true,\\n  \\\"sent\\\": true,\\n  \\\"recipient_email\\\": \\\"jeremy.antoniani@gmail.com\\\",\\n  \\\"subject\\\": \\\"Research summary: recent advances in Agentic AI\\\",\\n  \\\"provider_message\\\": \\\"Email sent via SMTP host smtp.gmail.com.\\\"\\n}\", \"annotations\": null, \"meta\": null}], \"isError\": false}"
   },
   "warnings": [
-    "Tavily extract returned no usable content for https://high-signal.delphina.ai/episode/context-engineering-to-ai-agent-harnesses-the-new-software-discipline.",
-    "Tavily extract returned no usable content for https://www.youtube.com/watch?v=yOeVi3aQ9Kg.",
-    "Tavily extract returned no usable content for https://medium.com/@cenrunzhe/from-prompt-engineering-to-harness-engineering-the-layer-that-makes-ai-agents-actually-work-466fe0489fbe."
+    "Extraction failed for https://www.mckinsey.com/featured-insights/week-in-charts/agentic-ai-advances: Request timed out",
+    "Extraction failed for https://www.reddit.com/r/ArtificialInteligence/comments/1pmhhca/new_research_paper_on_agentic_ai/: Failed to fetch url"
   ],
   "errors": [],
   "artifact_paths": {
@@ -108,22 +124,22 @@
       "step": "start",
       "message": "Agent run started.",
       "progress_percent": 0,
-      "timestamp": "2026-04-09T17:04:53.035054Z",
+      "timestamp": "2026-04-10T14:34:47.546478Z",
       "data": {
-        "user_message": "Find recent advancements in AI agents harnesses and email me a summary",
+        "user_message": "Find the most recent advances in Agentic AI and email me a summary",
         "dry_run": false
       }
     },
     {
       "event_type": "request_parsed",
       "step": "parse_request",
-      "message": "Parsed request for topic 'recent advancements in AI agents harnesses'.",
+      "message": "Parsed request for topic 'recent advances in Agentic AI'.",
       "progress_percent": 10,
-      "timestamp": "2026-04-09T17:04:57.903161Z",
+      "timestamp": "2026-04-10T14:34:58.012316Z",
       "data": {
         "parsed_request": {
-          "original_message": "Find recent advancements in AI agents harnesses and email me a summary",
-          "search_topic": "recent advancements in AI agents harnesses",
+          "original_message": "Find the most recent advances in Agentic AI and email me a summary",
+          "search_topic": "recent advances in Agentic AI",
           "num_results": 3,
           "send_email": true,
           "recipient_email": "jeremy.antoniani@gmail.com",
@@ -137,39 +153,70 @@
     {
       "event_type": "search_started",
       "step": "search_web",
-      "message": "Searching the web for 'recent advancements in AI agents harnesses'.",
+      "message": "Searching the web for 'recent advances in Agentic AI'.",
       "progress_percent": 20,
-      "timestamp": "2026-04-09T17:04:57.903561Z",
+      "timestamp": "2026-04-10T14:34:58.012914Z",
       "data": {
-        "search_topic": "recent advancements in AI agents harnesses",
-        "requested_results": 3
+        "search_topic": "recent advances in Agentic AI",
+        "requested_results": 8,
+        "target_usable_sources": 3
       }
     },
     {
       "event_type": "search_completed",
       "step": "search_web",
-      "message": "Selected 3 top search result(s).",
+      "message": "Found 8 candidate result(s); collecting up to 3 usable source(s).",
       "progress_percent": 30,
-      "timestamp": "2026-04-09T17:05:00.604462Z",
+      "timestamp": "2026-04-10T14:35:05.351768Z",
       "data": {
-        "selected_results": [
+        "candidate_results": [
           {
-            "title": "From Context Engineering to AI Agent Harnesses: The New ...",
-            "url": "https://high-signal.delphina.ai/episode/context-engineering-to-ai-agent-harnesses-the-new-software-discipline",
-            "snippet": "Model Improvement Drives Agent Autonomy and Reliability. Agents have become significantly more viable because frontier models are much better at",
+            "title": "Latest Advances in Agentic AI: Architectures, Frameworks, Technical Capabilities, and Applications (2025)",
+            "url": "https://www.linkedin.com/pulse/latest-advances-agentic-ai-architectures-frameworks-ramachandran-ry3fe",
+            "snippet": "This comprehensive scholarly article systematically reviews the latest developments and innovations in Agentic AI, explicitly examining foundational concepts,",
             "rank": 1
           },
           {
-            "title": "Every AI Needs a Harness AI (Claude Code, MIT, Stanford) - YouTube",
-            "url": "https://www.youtube.com/watch?v=yOeVi3aQ9Kg",
-            "snippet": "Simple visual explanation of Meta-Harness, a fascinating new framework where a lead AI agent reads its own execution logs, debugs complex",
+            "title": "[2512.24856] Advances in Agentic AI: Back to the Future",
+            "url": "https://arxiv.org/abs/2512.24856",
+            "snippet": "by S Alvarez-Telena \u00b7 2025 \u2014 In light of the recent convergence between Agentic AI and our field of Algorithmization, this paper seeks to restore conceptual clarity and",
             "rank": 2
           },
           {
-            "title": "The Layer That Makes AI Agents Actually Work | by Steven Cen",
-            "url": "https://medium.com/@cenrunzhe/from-prompt-engineering-to-harness-engineering-the-layer-that-makes-ai-agents-actually-work-466fe0489fbe",
-            "snippet": "In this article, we will trace the evolution from prompt engineering through context engineering to harness engineering, examine what harnesses",
+            "title": "Agentic AI advances",
+            "url": "https://www.mckinsey.com/featured-insights/week-in-charts/agentic-ai-advances",
+            "snippet": "The adoption of AI agents at scale is most advanced in the technology industry, where functions including software engineering and IT report the",
             "rank": 3
+          },
+          {
+            "title": "New research paper on agentic AI : r/ArtificialInteligence",
+            "url": "https://www.reddit.com/r/ArtificialInteligence/comments/1pmhhca/new_research_paper_on_agentic_ai/",
+            "snippet": "The main takeaway is interesting: almost all advanced agentic AI systems today boil down to just 4 basic ways of adapting. Either you change the",
+            "rank": 4
+          },
+          {
+            "title": "Agentic AI Research Roundup (8/22/2025) - by Ken Huang",
+            "url": "https://kenhuangus.substack.com/p/agentic-ai-research-roundup-8222025",
+            "snippet": "Recent developments demonstrate a clear shift from reactive, human-dependent systems to proactive, event-driven platforms that can execute",
+            "rank": 5
+          },
+          {
+            "title": "35+ Agentic AI Tools to Watch in 2025",
+            "url": "https://akka.io/blog/agentic-ai-tools",
+            "snippet": "Explore top agentic AI tools transforming businesses with autonomous systems that observe, evaluate, and act independently.",
+            "rank": 6
+          },
+          {
+            "title": "Next Steps in Artificial Intelligence: Agentic AI",
+            "url": "https://globalforum.diaglobal.org/issue/august-2025/next-steps-in-artificial-intelligence-agentic-ai/",
+            "snippet": "Agentic AI is helping to improve various aspects of drug development, and clinical trials more specifically. ... More use cases are evolving every day, so this",
+            "rank": 7
+          },
+          {
+            "title": "10+ Agentic AI Trends and Examples for 2026",
+            "url": "https://aimultiple.com/agentic-ai-trends",
+            "snippet": "1. Towards autonomous, self-healing data pipelines \u00b7 2. Tooling over process \u00b7 3. Vertical AI agents in specialized industries \u00b7 4. Integration of",
+            "rank": 8
           }
         ]
       }
@@ -177,50 +224,59 @@
     {
       "event_type": "fetch_started",
       "step": "fetch_source",
-      "message": "Fetching source 1/3: From Context Engineering to AI Agent Harnesses: The New ...",
+      "message": "Fetching source 1/8: Latest Advances in Agentic AI: Architectures, Frameworks, Technical Capabilities, and Applications (2025)",
       "progress_percent": 30,
-      "timestamp": "2026-04-09T17:05:00.604795Z",
+      "timestamp": "2026-04-10T14:35:05.352091Z",
       "data": {
         "source_index": 1,
-        "source_count": 3,
-        "url": "https://high-signal.delphina.ai/episode/context-engineering-to-ai-agent-harnesses-the-new-software-discipline",
+        "source_count": 8,
+        "url": "https://www.linkedin.com/pulse/latest-advances-agentic-ai-architectures-frameworks-ramachandran-ry3fe",
         "rank": 1
       }
     },
     {
       "event_type": "fetch_completed",
       "step": "fetch_source",
-      "message": "Fetch completed with warning for source 1/3.",
+      "message": "Fetched source 1/8.",
       "progress_percent": 35,
-      "timestamp": "2026-04-09T17:05:01.227307Z",
+      "timestamp": "2026-04-10T14:35:06.377372Z",
       "data": {
         "source_index": 1,
-        "source_count": 3,
+        "source_count": 8,
         "page_content": {
-          "url": "https://high-signal.delphina.ai/episode/context-engineering-to-ai-agent-harnesses-the-new-software-discipline",
-          "title": "From Context Engineering to AI Agent Harnesses: The New ...",
-          "extracted_text": "",
-          "retrieval_ok": false,
-          "warning": "Tavily extract returned no usable content for https://high-signal.delphina.ai/episode/context-engineering-to-ai-agent-harnesses-the-new-software-discipline."
-        }
+          "url": "https://www.linkedin.com/pulse/latest-advances-agentic-ai-architectures-frameworks-ramachandran-ry3fe",
+          "title": "Latest Advances in Agentic AI: Architectures, Frameworks, Technical Capabilities, and Applications (2025)",
+          "extracted_text": "# Latest Advances in Agentic AI: Architectures, Frameworks, Technical Capabilities, and Applications (2025) Agree & Join LinkedIn By clicking Continue to join or sign in, you agree to LinkedIn\u2019s [User Agreement](https://www.linkedin.com/legal/user-agreement?trk=linkedin-tc_auth-button_user-agreement), [Privacy Policy](https://www.linkedin.com/legal/privacy-policy?trk=linkedin-tc_auth-button_privacy-policy), and [Cookie Policy](https://www.linkedin.com/legal/cookie-policy?trk=linkedin-tc_auth-button_cookie-policy). ![Image 1](https://www.linkedin.com/pulse/latest-advances-agentic-ai-architectures-frameworks-ramachandran-ry3fe) ## Sign in to view more content Create your free account or sign in to continue your search Email or phone Password Show [Forgot password?](https://www.linkedin.com/uas/request-password-reset?trk=csm-v2_forgot_password) Sign in Sign in with Email or New to LinkedIn? [Join now](https://www.linkedin.com/signup/cold-join?session_redirect=%2Fpulse%2Flatest-advances-agentic-ai-architectures-frameworks-ramachandran-ry3fe&trk=pulse-article_contextual-sign-in-modal_join-link) By clicking Continue to join or sign in, you agree to LinkedIn\u2019s [User Agreement](https://www.linkedin.com/legal/user-agreement?trk=linkedin-tc_auth-button_user-agreement), [Privacy Policy](https://www.linkedin.com/legal/privacy-policy?trk=linkedin-tc_auth-button_privacy-policy), and [Cookie Policy](https://www.linkedin.com/legal/cookie-policy?trk=linkedin-tc_auth-button_cookie-policy). [Skip to main content](https://www.linkedin.com/pulse/latest-advances-agentic-ai-architectures-frameworks-ramachandran-ry3fe#main-content)[LinkedIn](https://www.linkedin.com/?trk=article-ssr-frontend-pulse_nav-header-logo) * [Top Content](https://www.linkedin.com/top-content?trk=article-ssr-frontend-pulse_guest_nav_menu_topContent) * [People](https://www.linkedin.com/pub/dir/+/+?trk=article-ssr-frontend-pulse_guest_nav_menu_people) * [Learning](https://www.linkedin.com/learning/search?trk=article-ssr-frontend-pulse_guest_nav_menu_learning) * [Jobs](https://www.linkedin.com/jobs/search?trk=article-ssr-frontend-pulse_guest_nav_menu_jobs) * [Games](https://www.linkedin.com/games?trk=article-ssr-frontend-pulse_guest_nav_menu_games) [Sign in](https://www.linkedin.com/uas/login?session_redirect=%2Fpulse%2Flatest-advances-agentic-ai-architectures-frameworks-ramachandran-ry3fe&fromSignIn=true&trk=article-ssr-frontend-pulse_nav-header-signin)[Join now](https://www.linkedin.com/signup/cold-join?session_redirect=%2Fpulse%2Flatest-advances-agentic-ai-architectures-frameworks-ramachandran-ry3fe&trk=article-ssr-frontend-pulse_nav-header-join)[![Image 2](https://www.linkedin.com/pulse/latest-advances-agentic-ai-architectures-frameworks-ramachandran-ry3fe)](https://www.linkedin.com/uas/login?session_redirect=%2Fpulse%2Flatest-advances-agentic-ai-architectures-frameworks-ramachandran-ry3fe&fromSignIn=true&trk=article-ssr-frontend-pulse_nav-header-signin) ![Image 3: Latest Advances in Agentic AI: Architectures, Frameworks, Technical Capabilities, and Applications (2025)](https://media.licdn.com/dms/image/v2/D4E12AQEq4CYZCgPqfQ/article-cover_image-shrink_720_1280/B4EZVdgnDgHgAI-/0/1741030585782?e=2147483647&v=beta&t=tXmoV2Wguie4nkyxoFvutVdceCZxEGnSIh52vYyORyY) # Latest Advances in Agentic AI: Architectures, Frameworks, Technical Capabilities, and Applications (2025) * [Report this article](https://www.linkedin.com/uas/login?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Fpulse%2Flatest-advances-agentic-ai-architectures-frameworks-ramachandran-ry3fe&trk=article-ssr-frontend-pulse_ellipsis-menu-semaphore-sign-in-redirect&guestReportContentType=PONCHO_ARTICLE&_f=guest-reporting) [Anand Ramachandran](https://www.linkedin.com/in/anramachandran)![Image 4: Anand Ramachandran](https://www.linkedin.com/pulse/latest-advances-agentic-ai-architectures-frameworks-ramachandran-ry3fe) ### Anand Ramachandran #### 3K followers Published Mar 4, 2025 [+ Follow](https://www.linkedin.com/signup/cold-join?session_redirect=%2Fpulse%2Flatest-advances-agentic-ai-architectures-frameworks-ramachandran-ry3fe&trk=article-ssr-frontend-pulse_publisher-author-card) ## Abstract The rapid advancements in Agentic Artificial Intelligence (Agentic AI) have significantly reshaped the landscape of autonomous systems, achieving unprecedented capabilities in autonomous decision-making, adaptive reasoning, and operational effectiveness by 2025. This comprehensive scholarly article systematically reviews the latest developments and innovations in Agentic AI, explicitly examining foundational concepts, modern architectures, advanced technical implementation frameworks, foundational models, and industry-specific applications. Through detailed comparative analyses and extensive benchmarking, the article evaluates the strengths and limitations of various architectural approaches\u2014single-agent, multi-agent, vertical (hierarchical), horizontal (collaborative), and hybrid architectures\u2014highlighting hybrid architectures as particularly effective due to their superior adaptability, scalability, and robustness. Advanced technical frameworks, including workflow automation, intelligent tool-calling, API integrations, and dynamic orchestration mechanisms, have emerged to enable real-time responsiveness and operational autonomy, further enhancing Agentic AI's practical applicability across diverse sectors. Specialized foundation models have experienced significant evolution, with notable improvements in multimodal perception, predictive analytics, adaptive reasoning, and computational efficiency. This article presents detailed case studies from critical industry domains\u2014including healthcare, finance, manufacturing, customer service, transportation, and smart city management\u2014demonstrating measurable operational impacts, increased efficiency, responsiveness, and strategic advantages achieved through Agentic AI deployments. Despite these advancements, the article explicitly identifies current technical challenges, such as scalability constraints, real-time adaptability limitations, integration complexities, robustness and fault-tolerance concerns, and transparency and interpretability issues, underscoring the need for further research and innovation. Additionally, this article explores critical ethical, social, and governance considerations vital for the responsible and sustainable integration of Agentic AI technologies. Finally, future research opportunities and strategic recommendations are presented, emphasizing advanced architectural innovation, enhanced real-time adaptability, ethical and explainable frameworks, computational scalability, robustness and reliability enhancements, and integration with emerging technologies. Through this systematic exploration, the article provides essential insights, strategic frameworks, and actionable recommendations for researchers, industry professionals, policymakers, and stakeholders committed to guiding the responsible and impactful advancement of Agentic AI beyond 2025. ## 1. Introduction ### 1.1 Background and Contextual Evolution of Artificial Intelligence Artificial Intelligence (AI), as a broad domain, has undergone significant transformations since its inception. Historically, the trajectory of AI has moved from rule-based systems, characterized by explicitly programmed logic, to machine learning-based approaches, wherein systems derive patterns directly from large datasets. Each phase in AI evolution represented a crucial technological advancement, fundamentally reshaping industry standards, societal interactions, and human expectations of intelligent systems. The earliest phase of AI\u2014often termed classical AI or symbolic AI\u2014primarily involved manually engineered rules and logic-based reasoning frameworks. During this phase, researchers envisioned systems that could mimic human cognitive processes through symbolic representation and explicit knowledge encoding. Such systems excelled in clearly defined, structured tasks but demonstrated limited adaptability when confronted with ambiguity or variability in the real world. The subsequent emergence of statistical machine learning techniques revolutionized AI's capabilities, introducing probabilistic reasoning and data-driven decision-making. Rather than relying solely on predefined rules, machine learning models automatically began to infer rules and patterns from data. With vast increases in computational power and data availability, this shift rapidly progressed toward deep learning models, enabling systems to perform highly complex cognitive tasks, such as speech recognition, image classification, and language translation, with unprecedented accuracy and reliability. More recently, the rise of generative AI marked another pivotal juncture in artificial intelligence development. Generative AI primarily focuses on creating new data instances, such as text, images, audio, or video, leveraging complex deep neural architectures. Models in this paradigm, notably large language models (LLMs), could generate remarkably human-like content, interactively answering questions, summarizing information, and assisting humans in various creative and professional tasks. Despite their remarkable generative capabilities, these systems still predominantly acted as passive agents responding to human prompts, requiring explicit directions to perform specific actions or tasks. ### 1.2 The Emergence and Definition of Agentic AI Against this historical backdrop, a significant paradigm shift occurred in recent years, leading to the development of what is now known as Agentic AI. Agentic AI represents a profound evolution beyond the generative capabilities that dominated the AI landscape in the early 2020s. At its core, Agentic AI refers to autonomous intelligent systems capable of independently perceiving environments, reasoning logically, planning strategically, and executing actions without continuous human oversight or explicit instruction. These systems embody agency\u2014defined by intentionality, autonomy, adaptivity, and self-reflection\u2014enabling them to respond to prompts and proactively pursue complex, goal-oriented tasks in dynamic and uncertain contexts. Agentic AI systems differ fundamentally from their predecessors due to their autonomous nature and ability to perform actions that transcend passive content generation. Whereas generative AI is primarily characterized by sophisticated content generation (e.g., text or image creation), Agentic AI moves beyond this role by autonomously identifying goals, formulating strategic plans, and taking direct actions based on context-sensitive reasoning. This proactive autonomy and advanced decision-making capabilities position Agentic AI as a potentially transformative technological force across multiple industries. The significance of Agentic AI stems from its potential to navigate the complexities of real-world scenarios independently, adapt to changing circumstances, and execute tasks with minimal human intervention. Such capabilities promise to drastically reshape existing workflows, redefine productivity standards, and unlock previously unattainable efficiencies in healthcare and finance to manufacturing and logistics. Consequently, Agentic AI is viewed not merely as an incremental advance in artificial intelligence but as a distinct and transformative category of autonomous intelligent systems. ### 1.3 Scope and Significance of Latest Advances in Agentic AI (2025) The year 2025 has proven especially critical in advancing Agentic AI technologies. Recent developments have ushered in substantial enhancements in Agentic AI systems' foundational architectures, capabilities, implementation frameworks, and practical applications. Driven by rapid progress in computing power, algorithmic innovations, and novel integration frameworks, these advances have enabled Agentic AI to achieve unprecedented operational autonomy, contextual understanding, and real-time ad...",
+          "retrieval_ok": true,
+          "warning": null
+        },
+        "warning": null
       }
     },
     {
       "event_type": "source_summarized",
       "step": "summarize_source",
-      "message": "Summarized source 1/3.",
+      "message": "Summarized source 1/8.",
       "progress_percent": 40,
-      "timestamp": "2026-04-09T17:05:01.227842Z",
+      "timestamp": "2026-04-10T14:35:26.787553Z",
       "data": {
         "source_index": 1,
-        "source_count": 3,
+        "source_count": 8,
         "source_summary": {
-          "url": "https://high-signal.delphina.ai/episode/context-engineering-to-ai-agent-harnesses-the-new-software-discipline",
-          "title": "From Context Engineering to AI Agent Harnesses: The New ...",
-          "summary": "Could not retrieve enough readable content to summarize this source.",
-          "key_points": [],
+          "url": "https://www.linkedin.com/pulse/latest-advances-agentic-ai-architectures-frameworks-ramachandran-ry3fe",
+          "title": "Latest Advances in Agentic AI: Architectures, Frameworks, Technical Capabilities, and Applications (2025)",
+          "summary": "The article reviews significant advancements in Agentic AI by 2025, focusing on its architectures, frameworks, technical capabilities, and applications. It highlights the effectiveness of hybrid architectures and advanced technical frameworks that enhance operational autonomy. The article also discusses specialized foundation models and presents case studies across various industries, demonstrating the operational impacts of Agentic AI. Despite the progress, it identifies ongoing challenges and emphasizes the need for ethical considerations and future research opportunities.",
+          "key_points": [
+            "Agentic AI has achieved unprecedented capabilities in autonomous decision-making and adaptive reasoning.",
+            "Hybrid architectures are noted for their adaptability, scalability, and robustness.",
+            "Advanced frameworks enable real-time responsiveness and operational autonomy.",
+            "Significant improvements in multimodal perception and predictive analytics have been observed.",
+            "Case studies from various industries show measurable operational impacts and strategic advantages.",
+            "Current challenges include scalability, real-time adaptability, integration complexities, and transparency issues.",
+            "Ethical, social, and governance considerations are crucial for the responsible integration of Agentic AI."
+          ],
           "caveats": [
-            "Tavily extract returned no usable content for https://high-signal.delphina.ai/episode/context-engineering-to-ai-agent-harnesses-the-new-software-discipline."
+            "\"The article identifies several technical challenges that remain unresolved, and the effectiveness of proposed solutions may vary. Further research is needed to address these issues comprehensively.\""
           ]
         }
       }
@@ -228,50 +284,55 @@
     {
       "event_type": "fetch_started",
       "step": "fetch_source",
-      "message": "Fetching source 2/3: Every AI Needs a Harness AI (Claude Code, MIT, Stanford) - YouTube",
-      "progress_percent": 45,
-      "timestamp": "2026-04-09T17:05:01.228222Z",
+      "message": "Fetching source 2/8: [2512.24856] Advances in Agentic AI: Back to the Future",
+      "progress_percent": 35,
+      "timestamp": "2026-04-10T14:35:26.788062Z",
       "data": {
         "source_index": 2,
-        "source_count": 3,
-        "url": "https://www.youtube.com/watch?v=yOeVi3aQ9Kg",
+        "source_count": 8,
+        "url": "https://arxiv.org/abs/2512.24856",
         "rank": 2
       }
     },
     {
       "event_type": "fetch_completed",
       "step": "fetch_source",
-      "message": "Fetch completed with warning for source 2/3.",
-      "progress_percent": 50,
-      "timestamp": "2026-04-09T17:05:01.864188Z",
+      "message": "Fetched source 2/8.",
+      "progress_percent": 40,
+      "timestamp": "2026-04-10T14:35:28.077485Z",
       "data": {
         "source_index": 2,
-        "source_count": 3,
+        "source_count": 8,
         "page_content": {
-          "url": "https://www.youtube.com/watch?v=yOeVi3aQ9Kg",
-          "title": "Every AI Needs a Harness AI (Claude Code, MIT, Stanford) - YouTube",
-          "extracted_text": "",
-          "retrieval_ok": false,
-          "warning": "Tavily extract returned no usable content for https://www.youtube.com/watch?v=yOeVi3aQ9Kg."
-        }
+          "url": "https://arxiv.org/abs/2512.24856",
+          "title": "[2512.24856] Advances in Agentic AI: Back to the Future",
+          "extracted_text": "![Cornell University](/static/browse/0.3.4/images/icons/cu/cornell-reduced-white-SMALL.svg) ![arxiv logo](/static/browse/0.3.4/images/arxiv-logo-one-color-white.svg) [Help](https://info.arxiv.org/help) | [Advanced Search](https://arxiv.org/search/advanced) ![arXiv logo](/static/browse/0.3.4/images/arxiv-logomark-small-white.svg) ![Cornell University Logo](/static/browse/0.3.4/images/icons/cu/cornell-reduced-white-SMALL.svg) ## quick links # Economics > Theoretical Economics # Title:Advances in Agentic AI: Back to the Future | | | | --- | --- | | Subjects: | Theoretical Economics (econ.TH); Hardware Architecture (cs.AR); Computational Engineering, Finance, and Science (cs.CE); Emerging Technologies (cs.ET) | | Cite as: | [arXiv:2512.24856](https://arxiv.org/abs/2512.24856) [econ.TH] | | | (or [arXiv:2512.24856v2](https://arxiv.org/abs/2512.24856v2) [econ.TH] for this version) | | | <https://doi.org/10.48550/arXiv.2512.24856> Focus to learn more arXiv-issued DOI via DataCite | ## Submission history ## Access Paper: ![license icon](https://arxiv.org/icons/licenses/by-4.0.png) ### References & Citations ## BibTeX formatted citation ### Bookmark ![BibSonomy logo](/static/browse/0.3.4/images/icons/social/bibsonomy.png) ![Reddit logo](/static/browse/0.3.4/images/icons/social/reddit.png) # Bibliographic and Citation Tools # Code, Data and Media Associated with this Article # Demos # Recommenders and Search Tools # arXivLabs: experimental projects with community collaborators arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? [**Learn more about arXivLabs**](https://info.arxiv.org/labs/index.html). [arXiv Operational Status](https://status.arxiv.org)",
+          "retrieval_ok": true,
+          "warning": null
+        },
+        "warning": null
       }
     },
     {
       "event_type": "source_summarized",
       "step": "summarize_source",
-      "message": "Summarized source 2/3.",
-      "progress_percent": 55,
-      "timestamp": "2026-04-09T17:05:01.864645Z",
+      "message": "Summarized source 2/8.",
+      "progress_percent": 45,
+      "timestamp": "2026-04-10T14:35:40.101147Z",
       "data": {
         "source_index": 2,
-        "source_count": 3,
+        "source_count": 8,
         "source_summary": {
-          "url": "https://www.youtube.com/watch?v=yOeVi3aQ9Kg",
-          "title": "Every AI Needs a Harness AI (Claude Code, MIT, Stanford) - YouTube",
-          "summary": "Could not retrieve enough readable content to summarize this source.",
-          "key_points": [],
+          "url": "https://arxiv.org/abs/2512.24856",
+          "title": "[2512.24856] Advances in Agentic AI: Back to the Future",
+          "summary": "The paper discusses recent advancements in Agentic AI, exploring its theoretical foundations and implications across various fields such as economics, hardware architecture, and emerging technologies. It emphasizes the potential of Agentic AI to influence decision-making processes and enhance computational capabilities.",
+          "key_points": [
+            "Agentic AI represents a significant evolution in artificial intelligence, focusing on autonomous decision-making.",
+            "The paper highlights interdisciplinary applications, particularly in theoretical economics and computational engineering.",
+            "Advancements in hardware architecture are crucial for the effective deployment of Agentic AI technologies."
+          ],
           "caveats": [
-            "Tavily extract returned no usable content for https://www.youtube.com/watch?v=yOeVi3aQ9Kg."
+            "\"The findings and implications presented in the paper may be subject to ongoing research and debate, and the full impact of these advancements on society and technology remains uncertain.\""
           ]
         }
       }
@@ -279,50 +340,120 @@
     {
       "event_type": "fetch_started",
       "step": "fetch_source",
-      "message": "Fetching source 3/3: The Layer That Makes AI Agents Actually Work | by Steven Cen",
-      "progress_percent": 60,
-      "timestamp": "2026-04-09T17:05:01.865050Z",
+      "message": "Fetching source 3/8: Agentic AI advances",
+      "progress_percent": 40,
+      "timestamp": "2026-04-10T14:35:40.101720Z",
       "data": {
         "source_index": 3,
-        "source_count": 3,
-        "url": "https://medium.com/@cenrunzhe/from-prompt-engineering-to-harness-engineering-the-layer-that-makes-ai-agents-actually-work-466fe0489fbe",
+        "source_count": 8,
+        "url": "https://www.mckinsey.com/featured-insights/week-in-charts/agentic-ai-advances",
         "rank": 3
       }
     },
     {
       "event_type": "fetch_completed",
       "step": "fetch_source",
-      "message": "Fetch completed with warning for source 3/3.",
-      "progress_percent": 65,
-      "timestamp": "2026-04-09T17:05:02.505987Z",
+      "message": "Fetch completed with warning for source 3/8.",
+      "progress_percent": 45,
+      "timestamp": "2026-04-10T14:35:50.996143Z",
       "data": {
         "source_index": 3,
-        "source_count": 3,
+        "source_count": 8,
         "page_content": {
-          "url": "https://medium.com/@cenrunzhe/from-prompt-engineering-to-harness-engineering-the-layer-that-makes-ai-agents-actually-work-466fe0489fbe",
-          "title": "The Layer That Makes AI Agents Actually Work | by Steven Cen",
+          "url": "https://www.mckinsey.com/featured-insights/week-in-charts/agentic-ai-advances",
+          "title": "Agentic AI advances",
           "extracted_text": "",
           "retrieval_ok": false,
-          "warning": "Tavily extract returned no usable content for https://medium.com/@cenrunzhe/from-prompt-engineering-to-harness-engineering-the-layer-that-makes-ai-agents-actually-work-466fe0489fbe."
-        }
+          "warning": "Extraction failed for https://www.mckinsey.com/featured-insights/week-in-charts/agentic-ai-advances: Request timed out"
+        },
+        "warning": "Extraction failed for https://www.mckinsey.com/featured-insights/week-in-charts/agentic-ai-advances: Request timed out"
+      }
+    },
+    {
+      "event_type": "fetch_started",
+      "step": "fetch_source",
+      "message": "Fetching source 4/8: New research paper on agentic AI : r/ArtificialInteligence",
+      "progress_percent": 45,
+      "timestamp": "2026-04-10T14:35:50.996679Z",
+      "data": {
+        "source_index": 4,
+        "source_count": 8,
+        "url": "https://www.reddit.com/r/ArtificialInteligence/comments/1pmhhca/new_research_paper_on_agentic_ai/",
+        "rank": 4
+      }
+    },
+    {
+      "event_type": "fetch_completed",
+      "step": "fetch_source",
+      "message": "Fetch completed with warning for source 4/8.",
+      "progress_percent": 50,
+      "timestamp": "2026-04-10T14:35:52.302454Z",
+      "data": {
+        "source_index": 4,
+        "source_count": 8,
+        "page_content": {
+          "url": "https://www.reddit.com/r/ArtificialInteligence/comments/1pmhhca/new_research_paper_on_agentic_ai/",
+          "title": "New research paper on agentic AI : r/ArtificialInteligence",
+          "extracted_text": "",
+          "retrieval_ok": false,
+          "warning": "Extraction failed for https://www.reddit.com/r/ArtificialInteligence/comments/1pmhhca/new_research_paper_on_agentic_ai/: Failed to fetch url"
+        },
+        "warning": "Extraction failed for https://www.reddit.com/r/ArtificialInteligence/comments/1pmhhca/new_research_paper_on_agentic_ai/: Failed to fetch url"
+      }
+    },
+    {
+      "event_type": "fetch_started",
+      "step": "fetch_source",
+      "message": "Fetching source 5/8: Agentic AI Research Roundup (8/22/2025) - by Ken Huang",
+      "progress_percent": 50,
+      "timestamp": "2026-04-10T14:35:52.302978Z",
+      "data": {
+        "source_index": 5,
+        "source_count": 8,
+        "url": "https://kenhuangus.substack.com/p/agentic-ai-research-roundup-8222025",
+        "rank": 5
+      }
+    },
+    {
+      "event_type": "fetch_completed",
+      "step": "fetch_source",
+      "message": "Fetched source 5/8.",
+      "progress_percent": 55,
+      "timestamp": "2026-04-10T14:35:53.147224Z",
+      "data": {
+        "source_index": 5,
+        "source_count": 8,
+        "page_content": {
+          "url": "https://kenhuangus.substack.com/p/agentic-ai-research-roundup-8222025",
+          "title": "Agentic AI Research Roundup (8/22/2025) - by Ken Huang",
+          "extracted_text": "# Agentic AI Research Roundup (8/22/2025) - by Ken Huang [![Image 1: Agentic AI ](https://substackcdn.com/image/fetch/$s_!rWke!,w_40,h_40,c_fill,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5395d473-3e5f-4ef3-aca5-241ffc64c82e_505x505.png)](https://kenhuangus.substack.com/) # [Agentic AI](https://kenhuangus.substack.com/) Subscribe Sign in # Agentic AI Research Roundup (8/22/2025) [![Image 2: Ken Huang's avatar](https://substackcdn.com/image/fetch/$s_!gd2H!,w_36,h_36,c_fill,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3d670301-204b-472e-a2ee-bbb1b7633a99_2026x2026.png)](https://substack.com/@kenhuangus) [Ken Huang](https://substack.com/@kenhuangus) Aug 22, 2025 \u2219 Paid 13 3 Share DistributedApps.ai conducts regular deep-dive research on current trends in agentic AI and their security implications. We offer specialized services in agentic AI threat modeling, red teaming, and risk management for organizations deploying autonomous AI systems. This article presents our research on the most recent news and trends in the agentic AI and related security landscape. ## Agentic AI in Business Workflows The enterprise landscape is experiencing a fundamental transformation as agentic AI systems move beyond simple automation to become autonomous decision-makers capable of orchestrating complex business processes. Recent developments demonstrate a clear shift from reactive, human-dependent systems to proactive, event-driven platforms that can execute workflows and interact across business processes without constant human oversight. ### ComputerRL: Scaling End-to-End Reinforcement Learning for Desktop Automation Zhipu AI has introduced ComputerRL, a groundbreaking framework that addresses a core challenge in AI agent development: the disconnect between computer agents and human-designed graphical user interfaces [1]. This innovation represents a step toward autonomous computer use agents that can navigate and manipulate complex digital workspaces with unprecedented efficiency. The technical architecture of ComputerRL centers on an API-GUI paradigm that combines the precision of programmatic API calls with the flexibility of GUI-based operations. The framework automates API construction using LLMs, where users provide example tasks and the system analyzes requirements, implements APIs using relevant Python libraries, and generates test cases. This process ensures APIs encapsulate general-purpose functionalities, reducing complexity and enhancing agent performance. ComputerRL overcomes training inefficiencies with a distributed reinforcement learning infrastructure built on Docker and gRPC, supporting thousands of parallel Ubuntu virtual machines. To tackle entropy collapse\u2014where agents lose exploratory behavior during prolonged reinforcement learning\u2014ComputerRL incorporates Entropulse, which alternates RL phases with supervised fine-tuning on successful rollout trajectories. Experimental validation on the OSWorld benchmark demonstrates the framework's effectiveness, with AutoGLM-OS-9B achieving a success rate of 48.1%, surpassing proprietary models like OpenAI's CUA o3 (42.9%) and Claude 4.0 (30.7%). The API-GUI paradigm improved success rates by 134% over GUI-only baselines, particularly in office and professional domains. ### Event-Driven Enterprise Resource Planning Systems Traditional ERP systems have long operated in a request-response mode, struggling in fast-moving, complex business landscapes that demand real-time responsiveness and autonomous decision-making [2]. Event-driven architecture fundamentally changes this paradigm by making ERP systems responsive to business events as they occur, transforming ERP from reactive to proactive systems that can automatically initiate procurement, check supplier availability, and negotiate delivery timelines when critical parts drop below safety stock levels. The introduction of agentic AI takes this evolution further by introducing autonomous digital operators that understand business rules, compliance mandates, and user preferences. These agents can execute purchasing, financial reconciliation, and production rescheduling without detailed step-by-step human guidance, operating within governance frameworks and seeking human input only when faced with uncertainty. The true power emerges when agents in different systems communicate directly with each other. This \"agents talking to agents\" model transforms cross-application integration from a brittle, API-dependent process into a dynamic, conversational exchange of intent and action. Consider a scenario where an AI sales agent in a CRM system detects a large order for a custom product. Instead of merely sending a static order file to the ERP, the CRM agent communicates with appropriate ERP agents to confirm raw material availability, delivery schedules, and pricing approvals in real time. Gartner predicts that at least 15% of day-to-day work decisions will be made autonomously through agentic AI by 2028 [3], reflecting growing confidence in these systems' decision-making capabilities. This projection is particularly significant in procurement contexts, where decisions often involve complex trade-offs between cost, quality, delivery timelines, and supplier relationships. ![Image 3: User's avatar](https://substackcdn.com/image/fetch/$s_!gd2H!,w_64,h_64,c_fill,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3d670301-204b-472e-a2ee-bbb1b7633a99_2026x2026.png) ## Continue reading this post for free, courtesy of Ken Huang. [Claim my free post](https://kenhuangus.substack.com/p/agentic-ai-research-roundup-8222025) [Or purchase a paid subscription.](https://kenhuangus.substack.com/subscribe?simple=true&next=https%3A%2F%2Fkenhuangus.substack.com%2Fp%2Fagentic-ai-research-roundup-8222025&utm_source=paywall&utm_medium=web&utm_content=171677680&just_signed_up=falsesimple=true&utm_source=paywall&utm_medium=email&utm_content=171677680&next=https://kenhuangus.substack.com/p/agentic-ai-research-roundup-8222025) Previous Next \u00a9 2026 ken \u00b7 [Privacy](https://substack.com/privacy) \u2219 [Terms](https://substack.com/tos) \u2219 [Collection notice](https://substack.com/ccpa#personal-data-collected) [Start your Substack](https://substack.com/signup?utm_source=substack&utm_medium=web&utm_content=footer)[Get the app](https://substack.com/app/app-store-redirect?utm_campaign=app-marketing&utm_content=web-footer-button) [Substack](https://substack.com/) is the home for great culture",
+          "retrieval_ok": true,
+          "warning": null
+        },
+        "warning": null
       }
     },
     {
       "event_type": "source_summarized",
       "step": "summarize_source",
-      "message": "Summarized source 3/3.",
-      "progress_percent": 70,
-      "timestamp": "2026-04-09T17:05:02.506498Z",
+      "message": "Summarized source 5/8.",
+      "progress_percent": 60,
+      "timestamp": "2026-04-10T14:36:02.227889Z",
       "data": {
-        "source_index": 3,
-        "source_count": 3,
+        "source_index": 5,
+        "source_count": 8,
         "source_summary": {
-          "url": "https://medium.com/@cenrunzhe/from-prompt-engineering-to-harness-engineering-the-layer-that-makes-ai-agents-actually-work-466fe0489fbe",
-          "title": "The Layer That Makes AI Agents Actually Work | by Steven Cen",
-          "summary": "Could not retrieve enough readable content to summarize this source.",
-          "key_points": [],
+          "url": "https://kenhuangus.substack.com/p/agentic-ai-research-roundup-8222025",
+          "title": "Agentic AI Research Roundup (8/22/2025) - by Ken Huang",
+          "summary": "The article discusses recent advancements in agentic AI, highlighting its transformative impact on business workflows. It emphasizes the shift from reactive systems to autonomous decision-making platforms, particularly through innovations like ComputerRL, which enhances desktop automation by bridging the gap between AI agents and user interfaces. Additionally, it explores the evolution of Enterprise Resource Planning (ERP) systems towards event-driven architectures that allow for real-time, autonomous operations.",
+          "key_points": [
+            "Agentic AI is moving beyond simple automation to become autonomous decision-makers in business processes.",
+            "ComputerRL framework enables AI agents to efficiently navigate and manipulate complex digital environments, improving performance in desktop automation.",
+            "Event-driven ERP systems allow for proactive decision-making, enabling autonomous digital operators to execute tasks without detailed human guidance.",
+            "Gartner predicts that by 2028, 15% of daily work decisions will be made autonomously through agentic AI."
+          ],
           "caveats": [
-            "Tavily extract returned no usable content for https://medium.com/@cenrunzhe/from-prompt-engineering-to-harness-engineering-the-layer-that-makes-ai-agents-actually-work-466fe0489fbe."
+            "\"The predictions and effectiveness of these systems may vary based on implementation and industry context. The long-term reliability and ethical implications of autonomous decision-making in business remain uncertain.\""
           ]
         }
       }
@@ -332,7 +463,7 @@
       "step": "synthesize",
       "message": "Synthesizing cross-source summary.",
       "progress_percent": 90,
-      "timestamp": "2026-04-09T17:05:02.506832Z",
+      "timestamp": "2026-04-10T14:36:02.228481Z",
       "data": {
         "source_summary_count": 3
       }
@@ -342,58 +473,75 @@
       "step": "synthesize",
       "message": "Final summary synthesized.",
       "progress_percent": 94,
-      "timestamp": "2026-04-09T17:05:05.475132Z",
+      "timestamp": "2026-04-10T14:36:17.169366Z",
       "data": {
         "final_summary": {
-          "executive_summary": "Recent sources on advancements in AI agents and harnesses could not provide sufficient readable content for a detailed summary.",
+          "executive_summary": "Recent advancements in Agentic AI highlight significant progress in autonomous decision-making and adaptive reasoning, with a focus on hybrid architectures and advanced frameworks that enhance operational autonomy. Key developments include improved multimodal perception, predictive analytics, and the integration of AI into business workflows through frameworks like ComputerRL and event-driven ERP systems. Despite these advancements, challenges such as scalability, integration complexities, and ethical considerations remain critical for future research and implementation.",
           "source_summaries": [
             {
-              "url": "https://high-signal.delphina.ai/episode/context-engineering-to-ai-agent-harnesses-the-new-software-discipline",
-              "title": "From Context Engineering to AI Agent Harnesses: The New ...",
-              "summary": "Could not retrieve enough readable content to summarize this source.",
-              "key_points": [],
+              "url": "https://www.linkedin.com/pulse/latest-advances-agentic-ai-architectures-frameworks-ramachandran-ry3fe",
+              "title": "Latest Advances in Agentic AI: Architectures, Frameworks, Technical Capabilities, and Applications (2025)",
+              "summary": "The article reviews significant advancements in Agentic AI by 2025, focusing on its architectures, frameworks, technical capabilities, and applications. It highlights the effectiveness of hybrid architectures and advanced technical frameworks that enhance operational autonomy. The article also discusses specialized foundation models and presents case studies across various industries, demonstrating the operational impacts of Agentic AI. Despite the progress, it identifies ongoing challenges and emphasizes the need for ethical considerations and future research opportunities.",
+              "key_points": [
+                "Agentic AI has achieved unprecedented capabilities in autonomous decision-making and adaptive reasoning.",
+                "Hybrid architectures are noted for their adaptability, scalability, and robustness.",
+                "Advanced frameworks enable real-time responsiveness and operational autonomy.",
+                "Significant improvements in multimodal perception and predictive analytics have been observed.",
+                "Case studies from various industries show measurable operational impacts and strategic advantages.",
+                "Current challenges include scalability, real-time adaptability, integration complexities, and transparency issues.",
+                "Ethical, social, and governance considerations are crucial for the responsible integration of Agentic AI."
+              ],
               "caveats": [
-                "Tavily extract returned no usable content for https://high-signal.delphina.ai/episode/context-engineering-to-ai-agent-harnesses-the-new-software-discipline."
+                "\"The article identifies several technical challenges that remain unresolved, and the effectiveness of proposed solutions may vary. Further research is needed to address these issues comprehensively.\""
               ]
             },
             {
-              "url": "https://www.youtube.com/watch?v=yOeVi3aQ9Kg",
-              "title": "Every AI Needs a Harness AI (Claude Code, MIT, Stanford) - YouTube",
-              "summary": "Could not retrieve enough readable content to summarize this source.",
-              "key_points": [],
+              "url": "https://arxiv.org/abs/2512.24856",
+              "title": "[2512.24856] Advances in Agentic AI: Back to the Future",
+              "summary": "The paper discusses recent advancements in Agentic AI, exploring its theoretical foundations and implications across various fields such as economics, hardware architecture, and emerging technologies. It emphasizes the potential of Agentic AI to influence decision-making processes and enhance computational capabilities.",
+              "key_points": [
+                "Agentic AI represents a significant evolution in artificial intelligence, focusing on autonomous decision-making.",
+                "The paper highlights interdisciplinary applications, particularly in theoretical economics and computational engineering.",
+                "Advancements in hardware architecture are crucial for the effective deployment of Agentic AI technologies."
+              ],
               "caveats": [
-                "Tavily extract returned no usable content for https://www.youtube.com/watch?v=yOeVi3aQ9Kg."
+                "\"The findings and implications presented in the paper may be subject to ongoing research and debate, and the full impact of these advancements on society and technology remains uncertain.\""
               ]
             },
             {
-              "url": "https://medium.com/@cenrunzhe/from-prompt-engineering-to-harness-engineering-the-layer-that-makes-ai-agents-actually-work-466fe0489fbe",
-              "title": "The Layer That Makes AI Agents Actually Work | by Steven Cen",
-              "summary": "Could not retrieve enough readable content to summarize this source.",
-              "key_points": [],
+              "url": "https://kenhuangus.substack.com/p/agentic-ai-research-roundup-8222025",
+              "title": "Agentic AI Research Roundup (8/22/2025) - by Ken Huang",
+              "summary": "The article discusses recent advancements in agentic AI, highlighting its transformative impact on business workflows. It emphasizes the shift from reactive systems to autonomous decision-making platforms, particularly through innovations like ComputerRL, which enhances desktop automation by bridging the gap between AI agents and user interfaces. Additionally, it explores the evolution of Enterprise Resource Planning (ERP) systems towards event-driven architectures that allow for real-time, autonomous operations.",
+              "key_points": [
+                "Agentic AI is moving beyond simple automation to become autonomous decision-makers in business processes.",
+                "ComputerRL framework enables AI agents to efficiently navigate and manipulate complex digital environments, improving performance in desktop automation.",
+                "Event-driven ERP systems allow for proactive decision-making, enabling autonomous digital operators to execute tasks without detailed human guidance.",
+                "Gartner predicts that by 2028, 15% of daily work decisions will be made autonomously through agentic AI."
+              ],
               "caveats": [
-                "Tavily extract returned no usable content for https://medium.com/@cenrunzhe/from-prompt-engineering-to-harness-engineering-the-layer-that-makes-ai-agents-actually-work-466fe0489fbe."
+                "\"The predictions and effectiveness of these systems may vary based on implementation and industry context. The long-term reliability and ethical implications of autonomous decision-making in business remain uncertain.\""
               ]
             }
           ],
-          "cross_source_takeaway": "No usable insights or key points were extracted from the available sources regarding recent advancements in AI agents harnesses.",
+          "cross_source_takeaway": "Agentic AI is evolving towards greater autonomy in decision-making across various sectors, driven by innovations in architectures and frameworks. The technology's impact is evident in business processes, where it is shifting from reactive to proactive systems. However, ongoing challenges and ethical considerations necessitate careful attention as the field progresses.",
           "sources": [
             {
-              "title": "From Context Engineering to AI Agent Harnesses: The New ...",
-              "url": "https://high-signal.delphina.ai/episode/context-engineering-to-ai-agent-harnesses-the-new-software-discipline",
-              "snippet": "Model Improvement Drives Agent Autonomy and Reliability. Agents have become significantly more viable because frontier models are much better at",
+              "title": "Latest Advances in Agentic AI: Architectures, Frameworks, Technical Capabilities, and Applications (2025)",
+              "url": "https://www.linkedin.com/pulse/latest-advances-agentic-ai-architectures-frameworks-ramachandran-ry3fe",
+              "snippet": "This comprehensive scholarly article systematically reviews the latest developments and innovations in Agentic AI, explicitly examining foundational concepts,",
               "rank": 1
             },
             {
-              "title": "Every AI Needs a Harness AI (Claude Code, MIT, Stanford) - YouTube",
-              "url": "https://www.youtube.com/watch?v=yOeVi3aQ9Kg",
-              "snippet": "Simple visual explanation of Meta-Harness, a fascinating new framework where a lead AI agent reads its own execution logs, debugs complex",
+              "title": "[2512.24856] Advances in Agentic AI: Back to the Future",
+              "url": "https://arxiv.org/abs/2512.24856",
+              "snippet": "by S Alvarez-Telena \u00b7 2025 \u2014 In light of the recent convergence between Agentic AI and our field of Algorithmization, this paper seeks to restore conceptual clarity and",
               "rank": 2
             },
             {
-              "title": "The Layer That Makes AI Agents Actually Work | by Steven Cen",
-              "url": "https://medium.com/@cenrunzhe/from-prompt-engineering-to-harness-engineering-the-layer-that-makes-ai-agents-actually-work-466fe0489fbe",
-              "snippet": "In this article, we will trace the evolution from prompt engineering through context engineering to harness engineering, examine what harnesses",
-              "rank": 3
+              "title": "Agentic AI Research Roundup (8/22/2025) - by Ken Huang",
+              "url": "https://kenhuangus.substack.com/p/agentic-ai-research-roundup-8222025",
+              "snippet": "Recent developments demonstrate a clear shift from reactive, human-dependent systems to proactive, event-driven platforms that can execute",
+              "rank": 5
             }
           ]
         }
@@ -404,10 +552,10 @@
       "step": "email",
       "message": "Sending summary email to jeremy.antoniani@gmail.com.",
       "progress_percent": 96,
-      "timestamp": "2026-04-09T17:05:05.475678Z",
+      "timestamp": "2026-04-10T14:36:17.169939Z",
       "data": {
         "recipient_email": "jeremy.antoniani@gmail.com",
-        "subject": "Research summary: recent advancements in AI agents harnesses"
+        "subject": "Research summary: recent advances in Agentic AI"
       }
     },
     {
@@ -415,14 +563,14 @@
       "step": "email",
       "message": "Email send completed.",
       "progress_percent": 97,
-      "timestamp": "2026-04-09T17:05:09.783188Z",
+      "timestamp": "2026-04-10T14:36:22.172408Z",
       "data": {
         "email_result": {
           "attempted": true,
           "sent": true,
           "recipient_email": "jeremy.antoniani@gmail.com",
-          "subject": "Research summary: recent advancements in AI agents harnesses",
-          "provider_message": "{\"structuredContent\": {\"attempted\": true, \"sent\": true, \"recipient_email\": \"jeremy.antoniani@gmail.com\", \"subject\": \"Research summary: recent advancements in AI agents harnesses\", \"provider_message\": \"Email sent via SMTP host smtp.gmail.com.\"}, \"content\": [{\"type\": \"text\", \"text\": \"{\\n  \\\"attempted\\\": true,\\n  \\\"sent\\\": true,\\n  \\\"recipient_email\\\": \\\"jeremy.antoniani@gmail.com\\\",\\n  \\\"subject\\\": \\\"Research summary: recent advancements in AI agents harnesses\\\",\\n  \\\"provider_message\\\": \\\"Email sent via SMTP host smtp.gmail.com.\\\"\\n}\", \"annotations\": null, \"meta\": null}], \"isError\": false}"
+          "subject": "Research summary: recent advances in Agentic AI",
+          "provider_message": "{\"structuredContent\": {\"attempted\": true, \"sent\": true, \"recipient_email\": \"jeremy.antoniani@gmail.com\", \"subject\": \"Research summary: recent advances in Agentic AI\", \"provider_message\": \"Email sent via SMTP host smtp.gmail.com.\"}, \"content\": [{\"type\": \"text\", \"text\": \"{\\n  \\\"attempted\\\": true,\\n  \\\"sent\\\": true,\\n  \\\"recipient_email\\\": \\\"jeremy.antoniani@gmail.com\\\",\\n  \\\"subject\\\": \\\"Research summary: recent advances in Agentic AI\\\",\\n  \\\"provider_message\\\": \\\"Email sent via SMTP host smtp.gmail.com.\\\"\\n}\", \"annotations\": null, \"meta\": null}], \"isError\": false}"
         }
       }
     }

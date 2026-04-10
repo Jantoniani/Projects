@@ -48,10 +48,39 @@ def _source_progress(source_index: int, source_count: int, stage_offset: int) ->
 
 def _format_extraction_warning(result_url: str, raw_warning: str | None) -> str:
     warning_text = (raw_warning or "").strip()
+    if not warning_text:
+        return f"Could not extract usable text from source: {result_url}."
+    if warning_text.startswith(
+        (
+            "Skipped likely unsupported source type:",
+            "Used Tavily search raw content fallback for source:",
+            "No usable text returned by Tavily extract for ",
+            "Tavily extract returned no matching usable content for ",
+            "Tavily extract returned an unexpected response shape for ",
+            "Tavily extract tool returned an error for ",
+            "Extraction failed for ",
+        )
+    ):
+        return warning_text
     if warning_text.startswith("Fetch failed for "):
         detail = warning_text.split(": ", 1)[1] if ": " in warning_text else warning_text
         return f"Extraction failed for source: {result_url}. {detail}"
     return f"Could not extract usable text from source: {result_url}."
+
+
+def _zero_source_error_message(warnings: list[str]) -> str:
+    combined_warnings = " ".join(warnings)
+    if "Tavily extract tool returned an error for " in combined_warnings:
+        return (
+            "No usable sources could be extracted because the Tavily extract tool "
+            "returned errors for every attempted source."
+        )
+    if "Tavily extract returned an unexpected response shape for " in combined_warnings:
+        return (
+            "No usable sources could be extracted because Tavily extract returned an "
+            "unexpected response shape for every attempted source."
+        )
+    return "No usable sources could be extracted from the search results."
 
 
 def run_agent_stream(
@@ -193,6 +222,7 @@ def run_agent_stream(
                 result.url,
                 query=state.parsed_request.search_topic,
                 fallback_title=result.title,
+                search_raw_content=result.raw_content,
                 config=cfg,
                 mcp_client=tool_client,
             )
@@ -254,7 +284,7 @@ def run_agent_stream(
                 break
 
         if not state.selected_results:
-            raise RuntimeError("No usable sources could be extracted from the search results.")
+            raise RuntimeError(_zero_source_error_message(state.warnings))
 
         if len(state.selected_results) < target_source_count:
             state.warnings.append(

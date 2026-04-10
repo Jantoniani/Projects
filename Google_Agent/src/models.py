@@ -57,6 +57,7 @@ class SearchResult(BaseModel):
     title: str
     url: str
     snippet: str | None = None
+    raw_content: str | None = Field(default=None, exclude=True)
     rank: int
 
     @field_validator("title")
