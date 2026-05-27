@@ -1,0 +1,40 @@
+{
+  "name": "AI Observability and Evaluation Platform ICP Rubric",
+  "label_thresholds": {
+    "High": [75, 100],
+    "Medium": [45, 74],
+    "Low": [0, 44]
+  },
+  "criteria": [
+    {
+      "key": "ai_ml_application_maturity",
+      "name": "AI/ML application maturity",
+      "weight": 30,
+      "description": "Is the company building real AI/ML/LLM products or workflows, especially customer-facing or production systems?"
+    },
+    {
+      "key": "production_complexity",
+      "name": "Production complexity",
+      "weight": 20,
+      "description": "Are these systems likely to be complex, high-volume, mission-critical, regulated, or customer-facing?"
+    },
+    {
+      "key": "observability_evaluation_need",
+      "name": "Observability/evaluation need",
+      "weight": 25,
+      "description": "Is there likely pain around monitoring, tracing, evals, hallucinations, drift, reliability, prompt/model changes, or quality assurance?"
+    },
+    {
+      "key": "technical_buyer_presence",
+      "name": "Technical buyer presence",
+      "weight": 15,
+      "description": "Does the company likely have AI engineers, ML engineers, data scientists, platform engineers, or technical product leaders?"
+    },
+    {
+      "key": "commercial_fit",
+      "name": "Commercial fit",
+      "weight": 10,
+      "description": "Does the company appear large, mature, funded, enterprise-oriented, or otherwise capable of buying platform software?"
+    }
+  ]
+}
